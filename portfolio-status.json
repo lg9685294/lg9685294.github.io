@@ -18,8 +18,8 @@
     }
   },
   "site": {
-    "version": "V23",
-    "updatedAt": "2026-11-30T01:30:00+08:00",
+    "version": "V24",
+    "updatedAt": "2026-11-30T02:15:00+08:00",
     "pages": {
       "home": "https://lg9685294.github.io/",
       "resume": "https://lg9685294.github.io/resume/",
@@ -133,11 +133,11 @@
       "end": "2026-08",
       "client": "深圳不鸣文化 · 红果 / 抖音",
       "inResume": false,
-      "portfolioPages": "P03-P19",
-      "pageCount": 17,
+      "portfolioPages": "P03-P20",
+      "pageCount": 18,
       "visuals": {
-        "ready": 225,
-        "total": 225
+        "ready": 18,
+        "total": 18
       },
       "videos": [],
       "keyData": [
@@ -175,11 +175,11 @@
       "end": "2026-08",
       "client": "深圳不鸣文化 · 红果 / 抖音",
       "inResume": true,
-      "portfolioPages": "P20-P26",
+      "portfolioPages": "P21-P27",
       "pageCount": 7,
       "visuals": {
-        "ready": 37,
-        "total": 37
+        "ready": 7,
+        "total": 7
       },
       "videos": [],
       "keyData": [
@@ -212,11 +212,11 @@
       "end": "2026-05",
       "client": "深圳不鸣文化 · 右豹 / 百度联盟",
       "inResume": true,
-      "portfolioPages": "P27-P28",
+      "portfolioPages": "P28-P29",
       "pageCount": 2,
       "visuals": {
-        "ready": 4,
-        "total": 4
+        "ready": 2,
+        "total": 2
       },
       "videos": [],
       "keyData": [
@@ -249,11 +249,11 @@
       "end": "2026-10",
       "client": "北美流媒体探索项目（OPC 联合主创）",
       "inResume": false,
-      "portfolioPages": "P29-P34",
+      "portfolioPages": "P30-P35",
       "pageCount": 6,
       "visuals": {
-        "ready": 57,
-        "total": 57
+        "ready": 6,
+        "total": 6
       },
       "videos": [],
       "keyData": [
@@ -286,11 +286,11 @@
       "end": "2025-03",
       "client": "微盟 KA 商家 · 淘宝 / 快手",
       "inResume": true,
-      "portfolioPages": "P35-P39",
-      "pageCount": 5,
+      "portfolioPages": "P36-P39",
+      "pageCount": 4,
       "visuals": {
-        "ready": 26,
-        "total": 26
+        "ready": 4,
+        "total": 4
       },
       "videos": [],
       "keyData": [
@@ -323,11 +323,11 @@
       "end": "2024-06",
       "client": "京东 × 快手星芒",
       "inResume": true,
-      "portfolioPages": "P40-P44",
-      "pageCount": 5,
+      "portfolioPages": "P40-P43",
+      "pageCount": 4,
       "visuals": {
-        "ready": 16,
-        "total": 16
+        "ready": 4,
+        "total": 4
       },
       "videos": [],
       "keyData": [
@@ -360,11 +360,11 @@
       "end": "2023-11",
       "client": "广汽丰田 · 宁德时代",
       "inResume": true,
-      "portfolioPages": "P45-P48",
-      "pageCount": 4,
+      "portfolioPages": "P44-P46",
+      "pageCount": 3,
       "visuals": {
-        "ready": 23,
-        "total": 23
+        "ready": 3,
+        "total": 3
       },
       "videos": [],
       "keyData": [
@@ -388,10 +388,10 @@
     }
   ],
   "materials": {
-    "have": 395,
+    "have": 46,
     "pending": 0,
     "todo": null,
-    "note": "按逐页明确标出的作品图位统计，概览中重复展示的位置分别计数。头像、二维码和排版示意不计入作品画面。未上网素材的制作进度待补。李果个人简历与 49 页影像作品集（2021—2026 六大代表项目与工业化制片总账）。"
+    "note": "按逐页明确标出的作品图位统计，概览中重复展示的位置分别计数。头像、二维码和排版示意不计入作品画面。未上网素材的制作进度待补。李果个人简历与 47 页影像作品集（2021—2026 六大代表项目与工业化制片总账）。"
   },
   "help": {
     "replyDocUrl": null,
@@ -412,8 +412,8 @@
   },
   "changelog": [
     {
-      "time": "2026-11-30T01:30:00+08:00",
-      "change": "全量更新线上 49 页影像作品集（P01—P49）：上线《日薪一万，我在博物馆值夜班》《予你深情侵入余生》与右豹 540 集产线、《IMMORTAL》4K 出海短片、微盟双 11 与《公关菜鸟》、京东《AI特工》、广汽丰田赛那与宁德时代车展六大专章及四年半工业化交付总账，同步全站目录与纯文本。"
+      "time": "2026-11-30T02:15:00+08:00",
+      "change": "全量同步最新 47 页精修影像作品集（P01—P47，2.5K Retina WebP 极速加载版）：含《日薪一万，我在博物馆值夜班》（新增 50 镜标准考题盲测与前 3 秒留存衰减复盘）、《予你深情侵入余生》与右豹 540 集产线（新增核心资产内控与外包门禁）、《IMMORTAL》4K 出海短片、微盟双 11 与《公关菜鸟》、京东《AI特工》、广汽丰田赛那与宁德时代车展六大专章及 P47 四年半工业化交付总账。"
     },
     {
       "time": "2026-11-27T18:20:00+08:00",
