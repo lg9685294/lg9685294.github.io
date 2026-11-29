@@ -1,85 +1,14 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>第 15 页 · 声画同步与微表情控制：CV 配音干声前置与 Seedance 2.5 哭腔贴合 · 李果作品集</title><link rel="canonical" href="/portfolio/15/"><link rel="alternate" type="text/plain" href="/portfolio/15/index.txt"><link rel="stylesheet" href="/reader.css"></head><body class="rr-public"><main id="pf-readable"><nav aria-label="阅读导航"><a href="/resume/">个人简历</a> · <a href="/portfolio/">作品集目录</a> · <a href="/help.html">待解决的问题和需要找的参考</a></nav><article id="p15"><header><p>李果 · 作品集 · 第 15 / 50 页</p><h1>声画同步与微表情控制：CV 配音干声前置与 Seedance 2.5 哭腔贴合</h1><p>Seedance 2.0/2.5 · 可灵 3.0 · Veo 3.1 · 抽卡损耗 5:1 → 1.3:1（废片率 ~22%）</p></header><div class="pf-reading-body">VO-DRIVEN CRYING LONG-TAKE SOP · 7 月主力调用 Seedance 2.0，8 月批次跟进接入 Seedance 2.5 多图参考与长镜头生成
-先定 CV 配音气口时码 → 后生微表情与唇形 · 杜绝漫剧“木偶对口型”
-SYNC 01 · 配音气口波形预拆解 AUDIO FIRST
-标定抽泣吸气与重音停顿帧
-剪辑前置导入 CV 哭戏干音，在 PR 标出耸肩吸气、咬唇屏息与泣音爆发帧时码，反向指导生成时长与情绪拐点。
-→
-SYNC 02 · Seedance 2.5 多图锁脸 MULTI-IMAGE REF
-四视图 + 礼服卡 + 光比板齐挂
-8 月批次升级 Seedance 2.5 多图参考，同时喂入段宴/容寄侨四视图、高定礼服材质卡与冷暖光比板，5–8s 长镜零崩脸。
-→
-SYNC 03 · 气口唇形与蓄泪递进 MICRO-ACTING
-眼眶泛红 → 隐忍咬唇 → 落泪控诉
-按时码分段写实提示词驱动睫毛微颤与泪珠滑落轨迹，使唇形开合幅度严丝合缝贴合配音哭腔气口。
-→
-SYNC 04 · 固定 Seed 局部修补 LOSS 5:1 → 1.3:1
-局部遮罩救活神仙表演镜头
-严禁因手部或耳饰小瑕疵整镜重抽盲赌——锁定原 Seed 提取问题帧进 ComfyUI/AE 局部修补，废片率压至约 22%。
-MULTI-MODEL SCENE ROUTING · 第 3—5 季分戏模型路由矩阵（按戏派单最优模型）
-戏份分类与时长占比
-主力路由模型
-导演调度边界与算力效能优势
-文戏眼神与哭戏特写 55% · EMOTION &amp; LIP
-Seedance 2.0 / 2.5 多图参考 + 5–8s 长镜头
-2.5D 半写实厚涂笔触最稳，微表情眼神拉扯与哭腔配音气口贴合度极高，担纲全剧男女主核心情感戏。
-宴会动作与走廊调度 30% · BLOCKING &amp; ACT
-可灵 3.0 3D白模定轴 + 首尾帧控制
-大空间透视与物理动量表现优异，精准承接摔杯转身、长廊高速跟拍追逐、扣腕抵墙及丝绸礼服摆动。
-雨夜庄园与气氛空镜 15% · AMBIENCE B-ROLL
-Veo 3.1 电影级物理光影空镜
-专攻暴雨冲刷落地玻璃、水晶吊灯焦外散景、迈巴赫雨夜驶入庄园等转场空镜，快速拉满豪门电影氛围。
-首尾定标与局部修片 100% · GATE &amp; REPAIR
-ComfyUI + Seed Lock 四视图定标 + 局部重绘
-生视频前统一校准 2.5D 礼服反射与冷暖光比；局部穿帮一律抽帧遮罩修补，严禁整镜盲抽浪费 API 算力。
-三级审片止损机制 ：全面推行 「① 四视图光影定标（拦截废首帧）→ ② 文戏 Seedance / 动作可灵 / 空镜 Veo 分流 → ③ 固定 Seed 局部修补」 ，将 5 人组平均抽卡损耗比由初期约 5:1 硬核压降至 1.3:1（综合废片率约 22%） 。
-5:1→1.3:1
-组内平均抽卡损耗比压降
-~22%
-稳态综合废片率（行业常超70%）
-3 模协同
-Seedance × 可灵 3.0 × Veo 3.1
-LOCAL REPAIR TRIAGE ARCHIVE · 疑难废镜「固定 Seed 局部修补」三大实战排障档案
-排障档案 01 · 哭戏抬手拭泪「指节粘连 / 六指伪影」无损救片
-SEED LOCK + COMFYUI INPAINT
-DEFECT · 原生局部瑕疵 FR 42–60
-[ 废镜病灶槽位 ]
-眼神落泪极佳，但抬手擦泪瞬间指尖融化重影
-若盲目重抽将丢失神仙眼神 HOLD
-→
-止损处方 ：保留原 Seed 过审母带，仅导出出错的 18 帧进 ComfyUI 叠加手部 Depth 遮罩局部重绘（Denoise 0.46），后期 AE Mocha 跟踪回贴修好手部层。
-节省 6–8 次盲抽 API 算力 15 MIN FIX
-→
-FIXED · 免检入库成片 PASSED
-[ 修后成片槽位 ]
-纤长手指拭泪自然 · 完整保留破碎感眼神
-ZERO RE-ROLL MASTER LOCKED
-排障档案 02 · 长句哽咽停顿处「CV 闭嘴吸气但角色多余动嘴」校准
-BREATH MASK + LIP RETIMING
-DEFECT · 声画气口错拍 02.4s—02.9s
-[ 废镜病灶槽位 ]
-配音停顿抽气 0.5s 期间，AI 嘴唇仍在开合
-破坏高潮哭戏真实沉浸感 DESYNC
-→
-止损处方 ：按配音气口切分 Seedance 2.5 双段提示词，并对 0.5s 抽气空隙施加下颌唇线静态软遮罩与光流补帧，仅保留胸口起伏与泪光闪烁。
-唇形气口误差压至 ≤2 帧 AV SYNCED
-→
-FIXED · 免检入库成片 PASSED
-[ 修后成片槽位 ]
-哽咽闭唇忍泪精准咬合 CV 换气声
-AUDIENCE ZERO COMPLAINT 25FPS
-排障档案 03 · 暖金晚宴切雨夜长廊「香槟缎面礼服褪色与钻饰闪烁」锁色
-PBR CARD + DAVINCI MASK
-DEFECT · 跨场材质漂移 6000K SCENE
-[ 废镜病灶槽位 ]
-冷蓝环境光吞噬香槟金礼服，褪成银灰塑料布
-跨集连戏严重穿帮 COLOR DRIFT
-→
-止损处方 ：Seedance 2.5 多图槽强挂高定礼服材质色卡保底色，成片交后期组达芬奇用 Magic Mask 单独分离礼服层，回补 15% 暖金高光反射。
-85 集多套高定礼服零色偏 LUT UNIFIED
-→
-FIXED · 免检入库成片 PASSED
-[ 修后成片槽位 ]
-冷蓝雨光下仍保留香槟丝缎微金贵气光泽
-CROSS-SEASON LOCK DAVINCI
-PART 01 · SEEDANCE 2.0/2.5 BREATH-LIP SYNC · MULTI-MODEL ROUTING &amp; 1.3:1 LOSS CONTROL
-NEXT: PURE FULL-BLEED CLIMAX VISUAL SPREAD (ROTATING CORRIDOR RAIN NIGHT) →</div></article><nav class="work-paging" aria-label="作品翻页"><a rel="prev" href="/portfolio/14/">上一页</a><a href="/portfolio/#p15">看这页原排版</a><a rel="next" href="/portfolio/16/">下一页</a></nav></main></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>第 15 页 · 配音干声前置定剪（Audio-First）与 REAPER 悬疑声场工程 · 李果作品集</title><link rel="canonical" href="/portfolio/15/"><link rel="alternate" type="text/plain" href="/portfolio/15/index.txt"><link rel="stylesheet" href="/reader.css"></head><body class="rr-public"><main id="pf-readable"><nav aria-label="阅读导航"><a href="/resume/">个人简历</a> · <a href="/portfolio/">作品集目录</a> · <a href="/help.html">待解决的问题和需要找的参考</a></nav><article id="p15"><header><p>李果 · 作品集 · 第 15 / 49 页</p><h1>配音干声前置定剪（Audio-First）与 REAPER 悬疑声场工程</h1><p>先排定林修、苏秘书对白与 0.5s 屏息气口时码，再按精确秒数反推 Seedance 2.5 生成时长，杜绝生片后再硬裁台词。</p></header><div class="pf-reading-body">配音干声前置定剪（Audio-First）与 REAPER 悬疑声场工程
+声画锁轴三项硬规矩
+01｜CV 干声前置定剪锁死单镜秒数
+先排定林修、苏秘书对白与 0.5s 屏息气口时码，再按精确秒数反推 Seedance 2.5 生成时长，杜绝生片后再硬裁台词。
+02｜中式古物物理拟音锚定诡异质感
+分层铺设青铜活体生锈摩擦声、宣纸脆响与岁月漏壶水滴脉冲，以高频器物细节弥补纯视觉惊悚度。
+03｜45Hz 地宫次声底床 + 侧链自动闪避
+ReaComp 自动在对白处压低弦乐与低频环境 -4.8dB，全集主输出响度统一锁死 -14.0 LUFS。
+A4 青铜氧化拟音轨
+金属氧化摩擦 × 活体铜锈蔓延
+A3 屏息气口卡点
+干声屏息半拍 × 瞳孔骤缩反应
+A5 滴水脉冲切镜点
+铜壶滴水脉冲 × 倒计时硬切点</div></article><nav class="work-paging" aria-label="作品翻页"><a rel="prev" href="/portfolio/14/">上一页</a><a href="/portfolio/#p15">看这页原排版</a><a rel="next" href="/portfolio/16/">下一页</a></nav></main></body></html>
