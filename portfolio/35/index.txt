@@ -1,9 +1,10 @@
 李果 · 影像作品集
 
-第 35 页 · 北美流媒体字幕声场质检与 PR × REAPER 实机精剪工程
+第 35 页 · 流媒体质检与双语母带 · 北美响度字幕规范与 PR × REAPER 精剪
 https://lg9685294.github.io/portfolio/35/
 
-北美流媒体质检与 PR × REAPER 实机精剪工程
+第三部分　《IMMORTAL》北美出海科幻先导片 北美流媒体响度字幕质检与 PR × REAPER 精剪
+流媒体质检与双语母带
 出海安全区与阅读阈值门禁
 Netflix Timed-Text PASS ✓
 90% Title-Safe 安全框检视
@@ -14,7 +15,7 @@ Netflix Timed-Text PASS ✓
 严守 Netflix ≤ 17 CPS 北美阅读阈值
 北美母语重音 EN-US ✓
 深海克制压抑气声，剔除夸张播音腔
-母带响度标准 -14.0 LUFS ✓
+母带响度标准 - 14.0 LUFS ✓
 45Hz 深海次声侧链闪避对白 -4.8dB
 工程规范 ➔ 成片逐镜落地实证
 S12 ➔ S26 声场切换

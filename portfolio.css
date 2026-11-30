@@ -1,8 +1,8 @@
 @page { size: 1920px 1080px; margin: 0; }
 .pf-deck-scope .slide, .pf-deck-scope .slide * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.pf-deck-scope { background: #080A0E; color: #F4F6FA; }
-.pf-deck-scope .slide { position: relative; width: 100%; height: 100%; overflow: hidden; background: #080A0E; }
-.pf-deck-scope .pf-slide-canvas { display: block; width: 100%; height: 100%; object-fit: contain; background: #080A0E; user-select: none; -webkit-user-drag: none; }
+.pf-deck-scope { background: #09090B; color: #F4F6FA; }
+.pf-deck-scope .slide { position: relative; width: 100%; height: 100%; overflow: hidden; background: #09090B; }
+.pf-deck-scope .pf-slide-canvas { display: block; width: 100%; height: 100%; object-fit: contain; background: #09090B; user-select: none; -webkit-user-drag: none; }
 .pf-deck-scope .pf-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 /* Surround the original fixed-size slides with a responsive reading surface. */
