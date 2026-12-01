@@ -59,49 +59,360 @@
 .cv-empty-note{padding-top:22px;font-size:13px;color:#69716b}
 
 
-.cv-detail.cv-page{--dd-accent:#294635;--dd-lettering:rgb(32 45 37 / 11%);display:flex;flex-direction:column;overflow:hidden;padding:11.5mm 15.5mm 12.5mm;background:#fff;color:#1e2420;font:400 12.5px/1.52 "Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
-.cv-detail.cv-page.is-continuation{padding-top:10.5mm}
-.dd-running-head{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 0 2mm;margin:0 0 2.4mm;border-bottom:1px solid #e3e7e1;font-size:10.5px;line-height:1.3;color:#667069;letter-spacing:.03em}
-.dd-running-head span:last-child{font:600 9.5px/1.3 "Helvetica Neue",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#838c85}
+/* Swiss Gestalt Two-Column A4 Detail Layout (aligned to xuzhenxing reference hierarchy) */
+.cv-detail.cv-page{
+  --dd-ink:#09090b;
+  --dd-ink-2:#27272a;
+  --dd-muted:#6e6e77;
+  --dd-faint:#9ca3af;
+  --dd-line:#e4e4e7;
+  --dd-line-strong:#18181b;
+  --dd-surface:#f7f7f8;
+  --dd-rail:114px;
+  --dd-gutter:18px;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  padding:13mm 15.5mm 12.5mm;
+  background:#ffffff;
+  color:var(--dd-ink-2);
+  font:400 11.35px/1.54 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.cv-detail.cv-page.is-continuation{padding-top:11.5mm}
+
+.dd-running-head{
+  flex:none;
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px;
+  padding-bottom:5.5px;
+  margin-bottom:11px;
+  border-bottom:1px solid var(--dd-line);
+  font-size:9.3px;
+  letter-spacing:.9px;
+  color:var(--dd-faint);
+}
+.dd-running-head span:last-child{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-weight:600;
+  letter-spacing:1.2px;
+}
+
 .dd-body{flex:1 1 auto;min-height:0;min-width:0;display:flow-root;overflow-wrap:anywhere}
-.dd-title{display:flex;justify-content:space-between;align-items:flex-end;gap:6mm;padding:0 0 2.8mm;border-bottom:1.5px solid #222b25}
-.dd-title-main{min-width:0}
-.dd-title h2{font-size:28px;letter-spacing:.04em;line-height:1.15;font-weight:780;color:#18201b;margin:0}
-.dd-target{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;margin-top:4px;font-size:12.2px;line-height:1.38;color:#5c665e;font-weight:550}
-.dd-target i{font-style:normal;color:#939c95}
-.dd-target [data-cv-field="title"]{font-size:14.6px;font-weight:720;color:var(--dd-accent);letter-spacing:.015em}
-.dd-watermark{flex:none;font:800 23px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--dd-lettering);user-select:none;padding-bottom:2px}
-.dd-profile{display:flex;align-items:center;gap:4mm;margin:2.8mm 0 .8mm;padding:2.6mm 3.6mm;background:#f6f7f4;border:1px solid #e2e6df;border-left:3px solid var(--dd-accent);border-radius:4px}
-.dd-photo{width:21mm;height:26.8mm;flex:none;object-fit:cover;object-position:center 32%;border-radius:3px;border:1px solid #d5dcd3;display:block;background:#ebede8}
-.dd-profile-grid{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.42fr);gap:3.8mm;align-items:center}
-.dd-info{min-width:0;display:grid;gap:3px}
-.dd-info+.dd-info{border-left:1px solid #d8ddd5;padding-left:3.8mm}
-.dd-info p{display:grid;grid-template-columns:4.1em minmax(0,1fr);align-items:baseline;gap:5px;font-size:11.8px;line-height:1.38;margin:0}
-.dd-info b{color:#5d675f;font-weight:550;letter-spacing:.01em}
-.dd-info p>span{min-width:0;font-size:12.2px;line-height:1.38;font-weight:640;color:#1e2621;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
-.dd-info [data-cv-field="salary"]{color:var(--dd-accent);font-weight:720}
-.dd-info a{color:inherit;text-decoration:underline;text-decoration-color:#9aa69d;text-underline-offset:2px}
-.dd-section{display:flex;align-items:baseline;gap:8px;padding:10px 0 4px;margin:0 0 2px;border-bottom:1px solid #dfe4dd;line-height:1.22}
-.dd-section::before{content:"";width:3px;height:12.5px;border-radius:1px;background:var(--dd-accent);align-self:center;flex:none}
-.dd-section b{font-size:14.6px;font-weight:760;color:#19221c;letter-spacing:.03em}
-.dd-section span{font:600 9.5px/1.2 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.085em;color:#6c756e}
-.dd-body>.cv-unit:first-child>.dd-section:first-child{padding-top:2px}
-.dd-record{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6.5px 0 2px}
-.dd-section+.dd-record{padding-top:3.5px}
-.dd-record-main{min-width:0;flex:1 1 auto;line-height:1.38}
-.dd-org{font-size:13px;font-weight:730;color:#1a221d;letter-spacing:0}
-.dd-role{display:inline-block;font-size:12px;font-weight:650;color:var(--dd-accent)}
-.dd-org+.dd-role::before{content:"｜";color:#9aa39c;font-weight:400;margin-right:2px}
-.dd-record-side{flex:none;text-align:right}
-.dd-date{font:550 11.5px/1.38 "Helvetica Neue","PingFang SC",sans-serif;color:#5a645d;font-variant-numeric:tabular-nums;letter-spacing:.015em;white-space:nowrap}
-.cv-dd-summary,.cv-dd-bullet,.cv-dd-edu,.cv-dd-qual,.cv-dd-copy{white-space:pre-wrap;font-size:12.4px;line-height:1.52;color:#303732;padding:1.2px 0}
-.cv-dd-summary{font-size:12.7px;line-height:1.55;color:#252d28;padding:2.5px 0 1px}
-.cv-dd-bullet{position:relative;padding-left:11px}
-.cv-dd-bullet:not(.cv-continued)::before{content:"•";position:absolute;left:0;top:1.2px;font-size:10.8px;font-weight:700;color:var(--dd-accent)}
-.cv-dd-edu{font-size:12.1px;line-height:1.48;color:#454e48;padding:1px 0}
-.cv-dd-qual{font-size:12.3px;line-height:1.52;padding:1.8px 0}
-.cv-dd-copy strong,.cv-dd-bullet strong,.cv-dd-qual strong,.cv-dd-summary strong{font-weight:700;color:#1b241e}
-.cv-detail .cv-folio{font-size:10px;color:#6e7670;bottom:5.5mm;right:15.5mm}
+
+/* 1. MASTHEAD: Left info stack + bottom portfolio strip aligned flush with right framed portrait */
+.dd-masthead{
+  display:grid;
+  grid-template-columns:1fr 118px;
+  gap:22px;
+  align-items:stretch;
+  padding-bottom:13.5px;
+  border-bottom:1.5px solid var(--dd-line-strong);
+  margin-bottom:14px;
+}
+.dd-masthead.no-photo{grid-template-columns:1fr}
+.dd-masthead-info{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-width:0;
+}
+.dd-eyebrow{
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.1px;
+  color:var(--dd-faint);
+  text-transform:uppercase;
+  margin-bottom:3.5px;
+}
+.dd-name-line{
+  display:flex;
+  align-items:baseline;
+  gap:11px;
+  flex-wrap:wrap;
+}
+.dd-name{
+  font-size:27px;
+  font-weight:800;
+  color:var(--dd-ink);
+  letter-spacing:3px;
+  line-height:1.1;
+  margin:0;
+}
+.dd-name-en{
+  font-size:10px;
+  font-weight:500;
+  letter-spacing:2px;
+  color:var(--dd-faint);
+}
+.dd-role{
+  margin-top:5.5px;
+  font-size:12.6px;
+  font-weight:650;
+  color:var(--dd-ink);
+  letter-spacing:.2px;
+}
+.dd-meta-stack{
+  margin-top:7.5px;
+  display:flex;
+  flex-direction:column;
+  gap:2.5px;
+  font-size:10.65px;
+  color:var(--dd-muted);
+}
+.dd-meta-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:2px 0;
+}
+.dd-meta-row>span+span::before{
+  content:"|";
+  color:#d4d4d8;
+  margin:0 6.5px;
+}
+.dd-meta-row strong{
+  color:var(--dd-ink-2);
+  font-weight:600;
+  font-variant-numeric:tabular-nums;
+}
+.dd-meta-row a{color:var(--dd-ink-2);text-decoration:none}
+
+.dd-portfolio-strip{
+  margin-top:9px;
+  background:var(--dd-surface);
+  border-left:2px solid var(--dd-ink);
+  padding:5.5px 10.5px;
+  font-size:10.8px;
+  color:var(--dd-ink-2);
+  display:flex;
+  flex-direction:column;
+  gap:1.5px;
+}
+.dd-pf-top{
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.dd-pf-k{
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.8px;
+  color:var(--dd-ink);
+}
+.dd-pf-url{
+  font-weight:600;
+  color:var(--dd-ink);
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+.dd-pf-desc{
+  color:var(--dd-muted);
+  font-size:10.2px;
+  line-height:1.38;
+}
+
+.dd-portrait-frame{
+  width:118px;
+  height:100%;
+  min-height:152px;
+  padding:3px;
+  margin:0;
+  background:#ffffff;
+  border:1px solid #d4d4d8;
+  position:relative;
+  overflow:hidden;
+}
+.dd-portrait-frame .dd-photo{
+  position:absolute;
+  inset:3px;
+  width:calc(100% - 6px);
+  height:calc(100% - 6px);
+  object-fit:cover;
+  object-position:50% 22%;
+  display:block;
+}
+
+/* 2. SWISS GESTALT TWO-COLUMN RAIL GRID */
+.dd-sec{margin-bottom:13px}
+.dd-sec-open{margin-top:2px}
+.dd-sec-head{
+  display:grid;
+  grid-template-columns:var(--dd-rail) 1fr;
+  gap:var(--dd-gutter);
+  align-items:end;
+  margin-bottom:8.5px;
+}
+.dd-sec-tag{
+  font-size:11.3px;
+  font-weight:800;
+  color:var(--dd-ink);
+  letter-spacing:.9px;
+  padding-bottom:4px;
+  border-bottom:1.5px solid var(--dd-ink);
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+}
+.dd-sec-tag b{font-weight:800}
+.dd-sec-num{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:9.6px;
+  font-weight:600;
+  color:var(--dd-faint);
+}
+.dd-sec-rule{
+  border-bottom:1px solid var(--dd-line);
+  padding-bottom:4px;
+  font-size:9.2px;
+  letter-spacing:1.5px;
+  color:var(--dd-faint);
+  text-transform:uppercase;
+  font-weight:600;
+}
+
+.dd-grid-row{
+  display:grid;
+  grid-template-columns:var(--dd-rail) 1fr;
+  gap:var(--dd-gutter);
+  align-items:start;
+  margin-bottom:10.5px;
+}
+.dd-grid-row.is-last-row{margin-bottom:13.5px}
+.cv-unit:last-child .dd-grid-row.is-last-row,.cv-unit:last-child .dd-sec{margin-bottom:0}
+
+.dd-rail{padding-top:1.5px;min-width:0}
+.dd-rail-time{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:10.3px;
+  font-weight:600;
+  color:var(--dd-ink-2);
+  font-variant-numeric:tabular-nums;
+  line-height:1.4;
+}
+.dd-rail-sub{
+  margin-top:2px;
+  font-size:9.8px;
+  color:var(--dd-muted);
+  line-height:1.36;
+}
+.dd-rail-sub.is-flagship{
+  color:var(--dd-ink);
+  font-weight:600;
+}
+.dd-rail-label{
+  font-size:11px;
+  font-weight:700;
+  color:var(--dd-ink);
+  line-height:1.46;
+}
+.dd-rail-note{
+  font-size:9.7px;
+  color:var(--dd-faint);
+  margin-top:1.5px;
+  line-height:1.35;
+}
+
+.dd-main-col{min-width:0}
+.dd-item-title{
+  font-size:12.3px;
+  font-weight:700;
+  color:var(--dd-ink);
+  line-height:1.36;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:2px 9px;
+}
+.dd-org{color:var(--dd-ink);font-weight:750}
+.dd-item-role{
+  font-size:11px;
+  font-weight:600;
+  color:var(--dd-muted);
+}
+.dd-item-lead{
+  margin-top:2.5px;
+  font-size:10.6px;
+  color:var(--dd-muted);
+  line-height:1.45;
+}
+
+.dd-points{
+  list-style:none;
+  margin:3.5px 0 0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+.dd-points li{
+  position:relative;
+  padding-left:10px;
+  font-size:11.25px;
+  color:var(--dd-ink-2);
+  line-height:1.54;
+}
+.dd-points li::before{
+  content:"·";
+  position:absolute;
+  left:0;
+  top:0;
+  font-weight:900;
+  color:var(--dd-ink);
+}
+.dd-points strong,.dd-profile-points strong,.dd-profile-copy strong,.dd-skill-text strong{
+  color:var(--dd-ink);
+  font-weight:650;
+}
+
+.dd-profile-box{
+  display:grid;
+  grid-template-columns:var(--dd-rail) 1fr;
+  gap:var(--dd-gutter);
+  align-items:start;
+}
+.dd-profile-points{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+.dd-profile-points li,.dd-profile-copy{
+  font-size:11.15px;
+  color:var(--dd-ink-2);
+  line-height:1.48;
+}
+.dd-profile-points strong{font-weight:700}
+
+.dd-skill-row{
+  display:grid;
+  grid-template-columns:var(--dd-rail) 1fr;
+  gap:var(--dd-gutter);
+  align-items:baseline;
+  margin-bottom:3.5px;
+}
+.dd-skill-row:last-child{margin-bottom:0}
+.dd-skill-text{
+  font-size:11px;
+  color:var(--dd-ink-2);
+  line-height:1.46;
+}
+
+.cv-detail .cv-folio{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:8.8px;
+  color:var(--dd-faint);
+  bottom:5mm;
+  right:15mm;
+  letter-spacing:.08em;
+}
+
+/* Preserve compact fallback rules for 1-page Brief */
 .cv-compact.cv-page{padding:11mm 13mm 12mm;gap:8mm}
 .cv-compact .cv-identity h2{font-size:43px}.cv-compact .cv-identity{padding-top:0}
 .cv-compact .cv-rule{margin:11px 0 8px}.cv-compact .cv-quote{padding-top:13px;line-height:1.58}

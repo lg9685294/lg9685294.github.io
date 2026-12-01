@@ -51,7 +51,8 @@ window.GUIDE = {esc: function escapeHTML(value) {
     let contactHead=sectionHeading("contact");
     const renderContactValue=(key,value)=>{
       const target=key==="portfolio"?portfolioURL(value):key==="email"&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)?"mailto:"+value:"";
-      return target&&!placeholders.has(key)?'<a href="'+esc(target)+'" target="_blank" rel="noopener noreferrer">'+esc(value)+'</a>':esc(value);
+      const display=key==="portfolio"?value.replace(/^https?:\/\//i,"").replace(/\/$/,""):value;
+      return target&&!placeholders.has(key)?'<a href="'+esc(target)+'" target="_blank" rel="noopener noreferrer">'+esc(display)+'</a>':esc(display);
     };
     const primaryItems=primaryContactKeys.map(key=>{
       const value=clean(doc[key]);if(!value)return "";
@@ -137,10 +138,97 @@ window.GUIDE = {esc: function escapeHTML(value) {
     }
     return pages;
   }
+  function balanceSinglePage(sheet) {
+    const sRect=sheet.getBoundingClientRect();
+    if(!sRect.height||!sheet.offsetHeight)return;
+    const scale=sRect.height/sheet.offsetHeight;
+    const unscaledBottom=el=>(el.getBoundingClientRect().bottom-sRect.top)/scale;
+    const glyphBottom=el=>{
+      const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+      let lastText=null,n;
+      while((n=walker.nextNode()))if(n.nodeValue.trim())lastText=n;
+      if(lastText){
+        const r=document.createRange();r.selectNodeContents(lastText);
+        const br=r.getBoundingClientRect();
+        if(br.height>0)return (br.bottom-sRect.top)/scale;
+      }
+      return unscaledBottom(el);
+    };
+    const readPadTop=(el,fallback=18)=>{
+      const v=parseFloat(getComputedStyle(el).paddingTop);
+      return Number.isFinite(v)?v:fallback;
+    };
+
+    const BOTTOM_INSET=11;
+    const main=sheet.querySelector(".cv-main");
+    if(main&&main.childElementCount>1){
+      const mainBottom=unscaledBottom(main);
+      const lastMain=main.lastElementChild?.lastElementChild||main.lastElementChild;
+      const mSlack=Math.min(mainBottom-BOTTOM_INSET-glyphBottom(lastMain),72);
+      const mHeadings=Array.from(main.querySelectorAll(".cv-heading"));
+      if(mHeadings.length&&mSlack>3){
+        const add=Math.min(24,mSlack/mHeadings.length);
+        mHeadings.forEach(h=>{
+          h.style.paddingTop=(readPadTop(h)+add).toFixed(1)+"px";
+        });
+        if(main.scrollHeight>main.clientHeight+1){
+          const over=main.scrollHeight-main.clientHeight;
+          mHeadings.forEach(h=>{
+            h.style.paddingTop=Math.max(12,readPadTop(h)-over/mHeadings.length-0.5).toFixed(1)+"px";
+          });
+        }
+      }
+    }
+
+    const rail=sheet.querySelector(".cv-rail");
+    if(rail&&rail.childElementCount>1){
+      const railBottom=unscaledBottom(rail);
+      const awards=rail.querySelectorAll(".cv-award");
+      const lastAward=awards[awards.length-1];
+      if(lastAward)lastAward.style.paddingBottom="0px";
+      const lastTarget=lastAward?.lastElementChild||rail.lastElementChild;
+      const mainLast=main?.lastElementChild?.lastElementChild||main?.lastElementChild;
+      const targetY=mainLast?Math.min(railBottom-8,Math.max(railBottom-15,glyphBottom(mainLast))):railBottom-BOTTOM_INSET;
+      let slack=targetY-glyphBottom(lastTarget);
+
+      if(slack>20&&sheet.classList.contains("cv-compact")){
+        const touched=[];
+        const touch=(el,fn)=>{if(!el)return;touched.push([el,el.style.cssText]);fn(el);};
+        touch(rail.querySelector(".cv-contact-list"),el=>{el.style.gap="8.5px";});
+        touch(rail.querySelector(".cv-meta-divided"),el=>{el.style.marginTop="11px";el.style.paddingTop="11px";});
+        touch(rail.querySelector(".cv-meta-grid"),el=>{el.style.gap="9px 12px";});
+        rail.querySelectorAll(".cv-skill").forEach(el=>touch(el,x=>{x.style.padding="5px 0 7px";}));
+        awards.forEach((el,idx)=>touch(el,x=>{x.style.padding=idx===awards.length-1?"4px 0 0":"4px 0 8px";}));
+        rail.querySelectorAll(".cv-heading").forEach(h=>touch(h,x=>{x.style.paddingBottom="10px";}));
+        slack=targetY-glyphBottom(lastTarget);
+        if(slack<0||rail.scrollHeight>rail.clientHeight+1){
+          touched.forEach(([el,css])=>{el.style.cssText=css;});
+          slack=targetY-glyphBottom(lastTarget);
+        }
+      }
+
+      const headings=Array.from(rail.querySelectorAll(".cv-heading"));
+      const cappedSlack=Math.min(slack,headings.length*36);
+      if(headings.length&&cappedSlack>1.5){
+        const weights=headings.map((_,i)=>i===0&&rail.querySelector(".cv-picture")?0.7:1);
+        const wSum=weights.reduce((a,b)=>a+b,0);
+        headings.forEach((h,i)=>{
+          h.style.paddingTop=(readPadTop(h)+cappedSlack*(weights[i]/wSum)).toFixed(1)+"px";
+        });
+        if(rail.scrollHeight>rail.clientHeight+1){
+          const over=rail.scrollHeight-rail.clientHeight;
+          headings.forEach(h=>{
+            h.style.paddingTop=Math.max(12,readPadTop(h)-over/headings.length-0.5).toFixed(1)+"px";
+          });
+        }
+      }
+    }
+  }
   function build(holder, doc, isExample, caption="") {
     const parts=columns(doc,isExample),flows=[[".cv-main",parts.left],[".cv-rail",parts.right]];
     let pages=paginate(holder,flows,makePage);
     if(pages.length>1)pages=paginate(holder,flows,()=>{const sheet=makePage();sheet.classList.add("cv-compact");return sheet;});
+    if(pages.length===1)balanceSinglePage(pages[0]);
     pages.forEach((p,i)=>{
       p.setAttribute("aria-label",(caption||(isExample?"排版示例":"我的简历"))+"，第 "+(i+1)+" 页");
       p.querySelector(".cv-folio").textContent=[caption,isExample?"虚构排版示例":"",pages.length>1?(i+1)+" / "+pages.length:""].filter(Boolean).join("     ·     ");
@@ -202,8 +290,9 @@ function createResumeDetailModel() {
   "use strict";
   const {esc}=window.GUIDE;
   const {textFields,rowKinds,trim,lines,hasRow,normalize,blank,hasContent,migrate}=createResumeDetailModel();
-  const heading=(cn,en)=>'<h3 class="dd-section"><b>'+esc(cn)+'</b><span lang="en">'+esc(en)+'</span></h3>';
+
   const tagged=(key,value,cls="")=>trim(value)?'<span'+(cls?' class="'+cls+'"':'')+' data-cv-field="'+key+'">'+esc(value)+'</span>':"";
+
   function linkValue(key,value) {
     const raw=trim(value);
     if(!raw)return "";
@@ -211,72 +300,191 @@ function createResumeDetailModel() {
     if(key==="portfolio"&&!/\s/.test(raw)){
       const candidate=/^https?:\/\//i.test(raw)?raw:/^[\w-]+(?:\.[\w-]+)+(?:[/?#]|$)/i.test(raw)?"https://"+raw:"";
       if(candidate){
-        try{const u=new URL(candidate);if(["https:","http:"].includes(u.protocol))return '<a href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer">'+esc(raw)+'</a>';}catch{}
+        try{
+          const u=new URL(candidate);
+          const display=raw.replace(/^https?:\/\//i,"").replace(/\/$/,"");
+          if(["https:","http:"].includes(u.protocol))return '<a class="dd-pf-url" href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer">'+esc(display)+'</a>';
+        }catch{}
       }
     }
     return esc(raw);
   }
+
+  // Highlight lead-in clause before colon + key quantitative metrics inline (matching Swiss editorial scanning anchors)
+  const metricPattern=/((?:逾\s*)?\d[\d,.]*(?:\s*[—–-]\s*\d[\d,.]*)?\s*(?:亿\+?|万\+?|元\/分钟|元\/分|分钟|小时|集|部|套|支|条|镜|天|帧|轮|%|倍)(?:\+)?|\d+(?:\.\d+)?\s*:\s*\d+(?:\.\d+)?(?:\s*(?:压降至|压至|降至)\s*\d+(?:\.\d+)?\s*:\s*\d+(?:\.\d+)?)?|豆瓣\s*\d+(?:\.\d+)?\s*分|≥\s*\d+%|≤\s*\d+(?:\.\d+)?\s*(?:分钟|帧|天|元|CPS)|Seedance\s*2\.[05]|可灵\s*(?:1\.[56]|2\.[05](?:\s*Turbo)?|3\.0)|Veo\s*3(?:\.1)?|L0[–—-]L3)/gu;
+
+  function richLine(raw, boldLead=true) {
+    let rest=trim(raw), prefixHtml="";
+    if(boldLead){
+      const lead=rest.match(/^([\p{L}\d][^：:\n]{0,22}(?:：|:(?![\d/])))\s*/u);
+      if(lead){
+        prefixHtml='<strong>'+esc(lead[1])+'</strong>';
+        rest=rest.slice(lead[0].length);
+      }
+    }
+    const highlighted=esc(rest).replace(metricPattern,'<strong class="dd-metric">$1</strong>');
+    return prefixHtml+highlighted;
+  }
+
+  function secHead(cn,num,en) {
+    return '<div class="dd-sec-head"><div class="dd-sec-tag"><b>'+esc(cn)+'</b><span class="dd-sec-num">'+esc(num)+'</span></div><div class="dd-sec-rule" lang="en">'+esc(en)+'</div></div>';
+  }
+
+  function splitRailDate(rawDate) {
+    const raw=trim(rawDate);
+    if(!raw)return {time:"",sub:""};
+    const parts=raw.split(/\s*[｜|]\s*/);
+    return {time:parts[0]||"",sub:parts.slice(1).join("<br>")};
+  }
+
+  function pinyinName(name) {
+    const n=trim(name);
+    if(n==="李果")return "LI GUO";
+    return "";
+  }
+
   function profile(d) {
-    const info=(name,key,value)=>trim(value)?'<p><b>'+name+'</b><span data-cv-field="'+key+'">'+linkValue(key,value)+'</span></p>':"";
     const salaryLabel=d.workView==="projection"?"期望薪资":"目前薪资";
-    const personal=info("工作年限","years",d.years)+info("学历","degree",d.degree)+info(salaryLabel,"salary",d.salary)+info("到岗时间","availability",d.availability)+info("出生年月","birth",d.birth);
-    const contact=info("电话","phone",d.phone)+info("邮箱","email",d.email)+
-      (trim(d.address)?info("居住地","address",d.address):info("意向城市","city",d.city))+info("作品集","portfolio",d.portfolio);
-    const photo=d.photo?'<img class="dd-photo" data-cv-field="photo" src="'+esc(d.photo)+'" alt="简历照片">':"";
-    const watermark=trim(d.sideLabel)?'<p class="dd-watermark" lang="en"><span data-cv-field="sideLabel">'+esc(d.sideLabel)+'</span></p>':'<p class="dd-watermark" lang="en">RESUME</p>';
-    return '<header class="dd-title"><div class="dd-title-main">'+(trim(d.name)?'<h2 data-cv-field="name">'+esc(d.name)+'</h2>':"")+
-      (trim(d.title)?'<div class="dd-target"><span>求职目标</span><i>·</i>'+tagged("title",d.title)+'</div>':"")+'</div>'+watermark+'</header>'+
-      (photo||personal||contact?'<div class="dd-profile">'+photo+'<div class="dd-profile-grid">'+
-        (personal?'<div class="dd-info">'+personal+'</div>':"")+(contact?'<div class="dd-info">'+contact+'</div>':"")+'</div></div>':"");
+    const topEdu=(d.education||[]).find(hasRow);
+    const degShort=(trim(d.degree)||trim(topEdu?.role).split(/[·\s]+/).pop()||"").replace(/研究生$/,"");
+    const eduSummary=topEdu?[trim(topEdu.org),degShort].filter(Boolean).join(" · "):degShort;
+
+    const row1=[
+      trim(d.city)?'<span>意向城市：<strong data-cv-field="city">'+esc(trim(d.city))+'</strong></span>':"",
+      trim(d.years)?'<span>工作经验：<strong data-cv-field="years">'+esc(trim(d.years))+'</strong></span>':"",
+      trim(d.salary)?'<span>'+salaryLabel+'：<strong data-cv-field="salary">'+esc(trim(d.salary))+'</strong></span>':"",
+      trim(d.availability)?'<span>到岗：<strong data-cv-field="availability">'+esc(trim(d.availability))+'</strong></span>':""
+    ].filter(Boolean).join("");
+
+    const row2=[
+      eduSummary?'<span><strong data-cv-field="degree">'+esc(eduSummary)+'</strong></span>':"",
+      trim(d.phone)?'<span>电话：<strong data-cv-field="phone">'+esc(trim(d.phone))+'</strong></span>':"",
+      trim(d.email)?'<span>邮箱：<span data-cv-field="email">'+linkValue("email",d.email)+'</span></span>':""
+    ].filter(Boolean).join("");
+
+    const eyebrowText=trim(d.sideLabel)&&trim(d.sideLabel)!=="RESUME"?trim(d.sideLabel):"CURRICULUM VITAE · 2021 — 2026";
+    const enName=pinyinName(d.name);
+    const pfStrip=trim(d.portfolio)?'<div class="dd-portfolio-strip"><div class="dd-pf-top"><span class="dd-pf-k">作品集直达</span><span data-cv-field="portfolio">'+linkValue("portfolio",d.portfolio)+'</span></div></div>':"";
+    const photo=d.photo?'<figure class="dd-portrait-frame" aria-label="形象照"><img class="dd-photo" data-cv-field="photo" src="'+esc(d.photo)+'" alt="简历照片"></figure>':"";
+
+    return '<header class="dd-masthead'+(photo?"":" no-photo")+'"><div class="dd-masthead-info"><div>'+
+      '<div class="dd-eyebrow" lang="en"><span data-cv-field="sideLabel">'+esc(eyebrowText)+'</span></div>'+
+      '<div class="dd-name-line">'+(trim(d.name)?'<h2 class="dd-name" data-cv-field="name">'+esc(d.name)+'</h2>':"")+(enName?'<span class="dd-name-en" lang="en">'+enName+'</span>':"")+'</div>'+
+      (trim(d.title)?'<div class="dd-role" data-cv-field="title">'+esc(d.title)+'</div>':"")+
+      ((row1||row2)?'<div class="dd-meta-stack">'+(row1?'<div class="dd-meta-row">'+row1+'</div>':"")+(row2?'<div class="dd-meta-row">'+row2+'</div>':"")+'</div>':"")+
+      '</div>'+pfStrip+'</div>'+photo+'</header>';
   }
-  function paragraphs(units,values,prefix,kind,path,emphasis=true) {
-    values.forEach((text,i)=>units.push({body:text,kind,path,prefix:i===0?prefix:"",emphasis}));
+
+  function aboutBlock(doc,num="01") {
+    const aboutLines=lines(doc.about);
+    if(!aboutLines.length)return null;
+    const isMulti=aboutLines.length>1;
+    const listHtml=isMulti
+      ?'<ul class="dd-profile-points" data-cv-field="about">'+aboutLines.map(l=>'<li>'+richLine(l,true)+'</li>').join("")+'</ul>'
+      :'<div class="dd-profile-copy" data-cv-field="about">'+richLine(aboutLines[0],false)+'</div>';
+    return {
+      html: '<section class="dd-sec">'+secHead("核心优势",num,"EXECUTIVE PROFILE")+
+        '<div class="dd-profile-box"><div class="dd-rail"></div>'+
+        '<div class="dd-main-col">'+listHtml+'</div></div></section>'
+    };
   }
-  function experience(units,doc,key,cn,en) {
-    let opening=heading(cn,en);
-    doc[key].forEach((row,index)=>{
-      if(!hasRow(row))return;
+
+  function entryRows(units,doc,key,cn,num,en) {
+    const valid=(doc[key]||[]).map((row,index)=>({row,index})).filter(x=>hasRow(x.row));
+    if(!valid.length)return;
+    let opening=secHead(cn,num,en);
+    valid.forEach(({row,index},pos)=>{
       const id=key+":"+index+":";
-      const orgPart=tagged(id+"org",row.org,"dd-org"),rolePart=tagged(id+"role",row.role,"dd-role"),datePart=tagged(id+"date",row.date,"dd-date");
-      const titleGroup=[orgPart,rolePart].filter(Boolean).join(" ");
-      const head=opening+'<div class="dd-record"><div class="dd-record-main">'+titleGroup+'</div>'+(datePart?'<div class="dd-record-side">'+datePart+'</div>':"")+'</div>';
+      const {time,sub}=splitRailDate(row.date);
+      const isFlagship=key==="projects"&&pos===0;
+      const railHtml='<div class="dd-rail">'+
+        (time?'<div class="dd-rail-time" data-cv-field="'+id+'date">'+esc(time)+'</div>':"")+
+        (sub?'<div class="dd-rail-sub'+(isFlagship?" is-flagship":"")+'">'+sub+'</div>':"")+
+        '</div>';
+      const titleHtml='<div class="dd-item-title">'+tagged(id+"org",row.org,"dd-org")+tagged(id+"role",row.role,"dd-item-role")+'</div>';
+      const rawLines=lines(row.text);
+      let leadHtml="",bulletLines=rawLines;
+      if(key==="education"){
+        if(rawLines.length)leadHtml='<div class="dd-item-lead" data-cv-field="'+id+'text">'+rawLines.map(l=>esc(l)).join("<br>")+'</div>';
+        bulletLines=[];
+      }else if(rawLines.length&&/^(?:工具链|部门定位|业务定位|项目定位|职责定位)[：:]/u.test(rawLines[0])){
+        const cleanedLead=rawLines[0].replace(/^(?:部门定位|业务定位|项目定位|职责定位)[：:]\s*/u,"");
+        leadHtml='<div class="dd-item-lead">'+esc(cleanedLead)+'</div>';
+        bulletLines=rawLines.slice(1);
+      }
+      const pointsHtml=bulletLines.length
+        ?'<ul class="dd-points" data-cv-field="'+id+'text">'+bulletLines.map(l=>'<li>'+richLine(l,true)+'</li>').join("")+'</ul>'
+        :"";
+      const rowCls="dd-grid-row"+(isFlagship?" is-flagship-row":"")+(pos===valid.length-1?" is-last-row":"");
+      units.push({
+        html: (opening?'<div class="dd-sec-open">'+opening+'</div>':"")+
+          '<article class="'+rowCls+'">'+railHtml+'<div class="dd-main-col">'+titleHtml+leadHtml+pointsHtml+'</div></article>'
+      });
       opening="";
-      const body=lines(row.text);
-      if(body.length)paragraphs(units,body,head,key==="education"?"dd-edu":"dd-bullet",id+"text",key!=="education");
-      else units.push({html:head});
     });
   }
-  function contentUnits(doc) {
-    const units=[{html:profile(doc)}],aboutLines=lines(doc.about);
-    paragraphs(units,aboutLines,heading("关于我","Executive Summary"),aboutLines.length>1?"dd-bullet":"dd-summary","about");
-    experience(units,doc,"work","工作经验","Work Experience");
-    experience(units,doc,"projects","项目经历","Selected Projects");
-    experience(units,doc,"education","教育背景","Education");
-    let opening=heading("技能证书","Skills & Honors");
-    for(const key of ["skillsText","languages","certificates","honorsText"]){
-      const values=lines(doc[key]);
-      if(!values.length)continue;
-      values[0]=textFields[key]+"："+values[0];
-      paragraphs(units,values,opening,"dd-qual",key,true);opening="";
+
+  function capabilityRows(units,doc,num="04") {
+    const rows=[];
+    const skillLines=lines(doc.skillsText);
+    if(skillLines.length>1){
+      skillLines.forEach((line,idx)=>{
+        const m=line.match(/^([^：:\n]{2,10})[：:]\s*(.*)$/u);
+        const label=m?m[1]:(idx===0?"核心技术":"制片与后期");
+        const body=m?m[2]:line;
+        rows.push('<div class="dd-skill-row"><div class="dd-rail-label">'+esc(label)+'</div><div class="dd-skill-text" data-cv-field="skillsText">'+richLine(body,false)+'</div></div>');
+      });
+    }else if(skillLines.length===1){
+      rows.push('<div class="dd-skill-row"><div class="dd-rail-label">专业技能</div><div class="dd-skill-text" data-cv-field="skillsText">'+richLine(skillLines[0],false)+'</div></div>');
     }
+    for(const [key,label] of [["languages","语言能力"],["certificates","技能证书"]]){
+      const vals=lines(doc[key]);
+      if(vals.length)rows.push('<div class="dd-skill-row"><div class="dd-rail-label">'+label+'</div><div class="dd-skill-text" data-cv-field="'+key+'">'+esc(vals.join("；"))+'</div></div>');
+    }
+    const honorLines=lines(doc.honorsText);
+    if(honorLines.length){
+      rows.push('<div class="dd-skill-row"><div class="dd-rail-label">荣誉奖项</div><div class="dd-skill-text" data-cv-field="honorsText">'+esc(honorLines.join(" ｜ ").replace(/[；;。]+$/u,""))+'</div></div>');
+    }
+    if(!rows.length)return;
+    units.push({
+      html: '<section class="dd-sec dd-cap-sec">'+secHead("专业能力",num,"CAPABILITIES & HONORS")+rows.join("")+'</section>'
+    });
+  }
+
+  function contentUnits(doc) {
+    const units=[{html:profile(doc)}];
+    const ab=aboutBlock(doc,"01");
+    if(ab)units.push(ab);
+    const hasProjects=(doc.projects||[]).some(hasRow);
+    entryRows(units,doc,"work","工作经历","02","WORK EXPERIENCE");
+    if(hasProjects)entryRows(units,doc,"projects","核心项目","03","SELECTED PROJECTS");
+    capabilityRows(units,doc,hasProjects?"04":"03");
+    entryRows(units,doc,"education","教育背景",hasProjects?"05":"04","EDUCATION");
     return units;
   }
+
   function build(holder,doc,caption="") {
-    const units=contentUnits(doc);
-    const runningLeft=[trim(doc.name),trim(doc.title)].filter(Boolean).join(" · ");
-    const runningRight=trim(doc.sideLabel)||"CURRICULUM VITAE";
-    const pages=window.ResumePaper.paginate(holder,[[".dd-body",units]],i=>{
-      const page=document.createElement("article");page.className="cv-page cv-detail"+(i>0?" is-continuation":"");
-      const headBar=i>0&&runningLeft?'<header class="dd-running-head"><span>'+esc(runningLeft)+'</span><span lang="en">'+esc(runningRight)+'</span></header>':"";
+    const runningLeft=[trim(doc.name),trim(doc.title)].filter(Boolean).join("  ·  ");
+
+    function makeSheet(i) {
+      const page=document.createElement("article");
+      page.className="cv-page cv-detail"+(i>0?" is-continuation":"");
+      const headBar=i>0&&runningLeft
+        ?'<header class="dd-running-head"><span>'+esc(runningLeft)+'</span><span lang="en">PAGE 0'+(i+1)+'</span></header>'
+        :"";
       page.innerHTML=headBar+'<div class="dd-body"></div><div class="cv-folio"></div>';
       return page;
-    });
+    }
+
+    const pages=window.ResumePaper.paginate(holder,[[".dd-body",contentUnits(doc)]],makeSheet);
+
     pages.forEach((p,i)=>{
       p.setAttribute("aria-label","详细版，第 "+(i+1)+" 页");
-      p.querySelector(".cv-folio").textContent=[caption,pages.length>1?(i+1)+" / "+pages.length:""].filter(Boolean).join(" · ");
+      p.querySelector(".cv-folio").textContent=[caption,pages.length>1?"PAGE 0"+(i+1)+" / 0"+pages.length:""].filter(Boolean).join(" · ");
     });
     return pages;
   }
+
   function assemble(brief,details,caption="") {
     const pages=[...brief,...details];
     details.forEach((page,i)=>{
@@ -286,5 +494,6 @@ function createResumeDetailModel() {
     });
     return pages;
   }
+
   window.ResumeDetail={normalize,blank,hasContent,migrate,build,assemble,contentUnits,textFields,rowKinds,hasRow};
 })();
