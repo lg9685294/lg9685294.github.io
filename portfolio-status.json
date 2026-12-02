@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0",
+  "schemaVersion": "2.1",
   "student": {
     "name": "李果",
     "targetRole": "AIGC 精品剧项目制片｜导演向 AI 视频主管",
@@ -18,13 +18,14 @@
     }
   },
   "site": {
-    "version": "seedRev49-P45",
-    "updatedAt": "2026-12-02T10:26:54+08:00",
+    "version": "seedRev49-P45-covers4",
+    "updatedAt": "2026-12-02T10:59:53+08:00",
     "pages": {
       "resumeDetail": "https://lg9685294.github.io/resume/detail/",
       "resumePdf": "https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-%E7%91%9E%E5%A3%AB%E5%8F%8C%E6%A0%8F2%E9%A1%B5%E7%89%88.pdf",
       "portfolio": "https://lg9685294.github.io/portfolio/",
       "portfolioPdf": "https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P45%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf",
+      "coversReview": "https://lg9685294.github.io/covers/",
       "fullText": "https://lg9685294.github.io/portfolio.txt",
       "llms": "https://lg9685294.github.io/llms.txt",
       "llmsFull": "https://lg9685294.github.io/llms-full.txt"
@@ -323,6 +324,62 @@
             "value": "稳定率超 98%"
           }
         ]
+      }
+    ]
+  },
+  "coverReview": {
+    "purpose": "本次作业评审专项：请老师与 AI 对 4 款候选封面（方案 A/B/C/D）对比现行基准封面 P01 提供选型判断与具体修改意见。",
+    "url": "https://lg9685294.github.io/covers/",
+    "candidates": [
+      {
+        "id": "a",
+        "badge": "候选方案 A",
+        "title": "3D 白模线框 → 4K 成片光束切割版",
+        "isBaseline": false,
+        "imageUrl": "https://lg9685294.github.io/covers/cover-a.jpg",
+        "pageUrl": "https://lg9685294.github.io/covers/#cover-a",
+        "layout": "左侧深蓝 3D 浑天仪线框预演（3D PREVIS WIREFRAME → 4K CINEMA MASTER），经斜向高能光束切割过渡至右侧《博物馆值夜班》《IMMORTAL》写实角色群像与黑衬衫个人半身立像。",
+        "reviewFocus": "突出「3D 白模锁透视 → 4K 成片交付」工业化管线特色；待评审点：手持发光道具与科幻切割感是否偏强、代表作剧名与履历信息露出是否足够直观。"
+      },
+      {
+        "id": "b",
+        "badge": "候选方案 B",
+        "title": "黑金双栏主作聚焦 + 履历索引版",
+        "isBaseline": false,
+        "imageUrl": "https://lg9685294.github.io/covers/cover-b.jpg",
+        "pageUrl": "https://lg9685294.github.io/covers/#cover-b",
+        "layout": "左栏整合姓名双核头衔、蓝衬衫商务头像及 4 段名企任职时间轴；右上大画幅主推《日薪一万，我在博物馆值夜班》（豆瓣 7.5 分 · 1.6 亿+ 播放），右下并列 02–05 四部代表作索引卡。",
+        "reviewFocus": "首屏 3 秒信息密度与业务说服力最高（头号爆款数据 + 四段名企背书 + 全赛道代表作同屏闭环），且黑金细线语言与 45 页内页完全统一；待评审点：封面元素较多时是否像目录页。"
+      },
+      {
+        "id": "c",
+        "badge": "候选方案 C",
+        "title": "分镜胶片阵列 + 跨画风角色群像版",
+        "isBaseline": false,
+        "imageUrl": "https://lg9685294.github.io/covers/cover-c.jpg",
+        "pageUrl": "https://lg9685294.github.io/covers/#cover-c",
+        "layout": "深蓝分镜故事板网格底纹，斜向光束汇集写实悬疑（《博物馆》《IMMORTAL》）与 2.5D 韩漫（《予你深情》段宴/容寄侨）双赛道角色群像，左侧胶囊模块化排布年限与全流程节点。",
+        "reviewFocus": "直观展示「写实短剧 + 2.5D 漫剧」跨画风角色资产把控力；待评审点：高饱和冷蓝科技底色与内页 #09090B 炭黑暖金画册的色调衔接，以及圆角胶囊框偏 UI 感的问题。"
+      },
+      {
+        "id": "d",
+        "badge": "候选方案 D",
+        "title": "黑金圆弧扇面 + 四大代表作并列版",
+        "isBaseline": false,
+        "imageUrl": "https://lg9685294.github.io/covers/cover-d.jpg",
+        "pageUrl": "https://lg9685294.github.io/covers/#cover-d",
+        "layout": "左侧黑金圆弧承载大字号主标题与个人定位，中部扇形胶片视窗自上而下并列 01《博物馆值夜班》、02《予你深情》、03《IMMORTAL》、04 京东《AI特工》，右下配浅蓝衬衫商务照。",
+        "reviewFocus": "与内页黑曜石金线色调同源，四部核心代表作剧名与画风一目了然，人像稳重亲和；待评审点：圆弧切割构图与右侧留白比例如何进一步精修。"
+      },
+      {
+        "id": "current",
+        "badge": "现行基准 P01",
+        "title": "当前在线版封面（三栏肖像居中 + 右侧三作竖列）",
+        "isBaseline": true,
+        "imageUrl": "https://lg9685294.github.io/covers/cover-current-p01.jpg",
+        "pageUrl": "https://lg9685294.github.io/covers/#cover-current",
+        "layout": "当前 45 页作品集正在使用的 P01 封面：左侧标题与金色细框联系方式，中部大幅商务肖像，右侧竖排三张代表作剧照缩略图。",
+        "reviewFocus": "作为本次比稿的对照基准：构图稳妥克制，但个人肖像面积占比偏大、代表作画面较小，因此本次尝试了 A/B/C/D 四种新方向请老师把关。"
       }
     ]
   }
