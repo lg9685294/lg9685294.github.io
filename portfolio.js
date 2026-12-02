@@ -204,7 +204,7 @@
     } else if (event.key.toLowerCase() === "f" && mode === "stage") fullscreen();
   });
   byId("btn-fullscreen").addEventListener("click", fullscreen);
-  byId("btn-print-deck").addEventListener("click", async () => { const imgs = Array.from(deck.querySelectorAll("img[loading=lazy]")); imgs.forEach(i => { i.loading = "eager"; }); await Promise.all(imgs.map(i => i.decode().catch(() => {}))); window.print(); });
+  byId("btn-print-deck")?.addEventListener("click", async () => { const imgs = Array.from(deck.querySelectorAll("img[loading=lazy]")); imgs.forEach(i => { i.loading = "eager"; }); await Promise.all(imgs.map(i => i.decode().catch(() => {}))); window.print(); });
   byId("btn-copy-link").addEventListener("click", async () => {
     setFragment(mode === "grid" ? gridFragment() : "#p" + META[selected - 1].pad);
     try {await navigator.clipboard.writeText(location.href); notify("已复制当前链接");}

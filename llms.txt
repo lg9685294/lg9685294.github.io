@@ -5,8 +5,9 @@
 ## 核心入口
 - [2页详细版个人简历（含45页作品集全文索引）](https://lg9685294.github.io/resume/detail/)
 - [2页详细版个人简历（纯文本+作品集全文）](https://lg9685294.github.io/resume/detail/index.txt)
-- [2页详细版个人简历（矢量 PDF）](https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-2%E9%A1%B5.pdf)
+- [2页详细版个人简历（矢量 PDF）](https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-%E7%91%9E%E5%A3%AB%E5%8F%8C%E6%A0%8F2%E9%A1%B5%E7%89%88.pdf)
 - [45页影像作品集（高清画册）](https://lg9685294.github.io/portfolio/)
+- [45页影像作品集（原版双端审阅 PDF）](https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P45%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf)
 - [简历+45页作品集单文件全量纯文本](https://lg9685294.github.io/llms-full.txt)
 
 ## 45页作品集逐页入口
