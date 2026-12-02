@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "student": {
     "name": "李果",
-    "targetRole": "AIGC精品剧项目制片｜导演向AI视频主管",
+    "targetRole": "AIGC 精品剧项目制片",
     "targetDirections": [
       "AI 精品短剧 / 漫剧",
       "写实科幻与悬疑短片",
@@ -18,18 +18,20 @@
     }
   },
   "site": {
-    "version": "V26",
-    "updatedAt": "2026-12-01T18:23:47+08:00",
+    "version": "seedRev49-P45",
+    "updatedAt": "2026-12-02T10:08:33+08:00",
     "pages": {
-      "home": "https://lg9685294.github.io/",
-      "resume": "https://lg9685294.github.io/resume/",
+      "resumeDetail": "https://lg9685294.github.io/resume/detail/",
+      "resumePdf": "https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-2%E9%A1%B5.pdf",
       "portfolio": "https://lg9685294.github.io/portfolio/",
-      "help": "https://lg9685294.github.io/help.html",
-      "fullText": "https://lg9685294.github.io/portfolio.txt"
+      "fullText": "https://lg9685294.github.io/portfolio.txt",
+      "llms": "https://lg9685294.github.io/llms.txt",
+      "llmsFull": "https://lg9685294.github.io/llms-full.txt"
     }
   },
   "resume": {
-    "summary": "4年+视频制作经验（3年+AIGC），\n覆盖剧本改编到成片交付全流程。",
+    "edition": "2页详细版",
+    "summary": "4 年+视频制作经验（3 年+ AIGC），打通从剧本、视频资产 SOP 定标到成片定剪混音的全流程。具备从 0 组建 AIGC 团队并带队量产经验，累计交付精品短剧与商业漫剧逾 1,100 分钟，将废片率由 80% 压至 23% 左右并实现多线正向盈利。",
     "education": [
       {
         "school": "浙江海洋大学",
@@ -98,335 +100,229 @@
       "P7"
     ],
     "skills": [
-      "剧本改编与前3秒留存钩子",
-      "分镜镜头语言与角色一致性控制",
-      "ComfyUI角色LoRA训练与锁形",
-      "Seedance / 可灵 / Veo 模型测评与调度",
-      "0→1组队SOP带教、排期预算与交付管理"
+      "AI 工具与工作流：24h 新模型盲测调度（Seedance 2.0 / 2.5、可灵 2.5 / 3.0、Veo 3.1、Midjourney、Runway）；ComfyUI（Flux / SDXL 角色 LoRA 训练、ControlNet、IP-Adapter、局部重绘）与 Blender 三维白模锁轴，制定角色一致性与提示词规范",
+      "编导与后期：选题筛评、剧本改编、前 3 秒钩子、分镜镜头语言、表演把控与配音前置定剪；PR / AE / PS / 达芬奇调色混音",
+      "团队组建与制片统筹：0→1 组建 5 人组与 SOP 带教、排期预算与单分钟成本核算，编剧 / 配音 / 后期 / 外部画师 / 投放跨部门统筹"
+    ],
+    "honors": [
+      "鸣白文化 · 年度商业定制短剧最佳视效奖（2024）",
+      "蓝色光标 · AIGC 动态预演提效标杆案例（2023）"
     ],
     "tools": [
       "Seedance 2.0",
+      "可灵 2.5",
       "Veo 3.1",
       "ComfyUI",
       "ControlNet",
+      "Midjourney",
+      "Runway",
       "Blender",
-      "PR",
       "AE"
     ]
   },
-  "projects": [
-    {
-      "id": "P1",
-      "name": "《日薪一万，我在博物馆值夜班》（首季豆瓣 7.5 分 AI 悬疑剧）",
-      "type": "中式器物悬疑 AI 精品短剧",
-      "nature": null,
-      "myRole": "项目制片 · 视听统筹",
-      "teamOrSolo": "团队",
-      "start": "2026-02",
-      "end": "2026-08",
-      "client": "深圳不鸣文化 · 红果 / 抖音",
-      "inResume": true,
-      "portfolioPages": "P03-P20",
-      "pageCount": 18,
-      "visuals": {
-        "ready": 18,
-        "total": 18
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "豆瓣评分",
-          "value": "7.5 分",
-          "source": "简历自述"
-        },
-        {
-          "metric": "前 3 秒留存",
-          "value": "31% 提升至 54.2%",
-          "source": "简历自述"
-        },
-        {
-          "metric": "承制体量",
-          "value": "第 2–3 季核心批次（含首季试样）",
-          "source": "简历自述"
-        },
-        {
-          "metric": "首轮过审率",
-          "value": "超 95%（损耗比约 1.8:1）",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    },
-    {
-      "id": "P2",
-      "name": "《予你深情侵入余生》系列 AI 漫剧（第3—4季核心45集）",
-      "type": "2.5D 豪门言情 AI 漫剧",
-      "nature": null,
-      "myRole": "项目制片",
-      "teamOrSolo": "团队",
-      "start": "2025-09",
-      "end": "2026-07",
-      "client": "深圳不鸣文化 · 红果 / 抖音",
-      "inResume": true,
-      "portfolioPages": "P21-P27",
-      "pageCount": 7,
-      "visuals": {
-        "ready": 7,
-        "total": 7
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "全系综合热度",
-          "value": "破 86 亿",
-          "source": "简历自述"
-        },
-        {
-          "metric": "红果收藏",
-          "value": "716 万",
-          "source": "简历自述"
-        },
-        {
-          "metric": "首轮过审率",
-          "value": "75% 提至 96%+（口型误差 ≤3 帧）",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    },
-    {
-      "id": "P3",
-      "name": "右豹商业订单池 × 百度 AI 精品漫剧产线",
-      "type": "商业漫剧规模化产线",
-      "nature": null,
-      "myRole": "项目制片",
-      "teamOrSolo": "团队",
-      "start": "2025-05",
-      "end": "2026-05",
-      "client": "深圳不鸣文化 · 右豹 / 百度联盟",
-      "inResume": false,
-      "portfolioPages": "P28-P29",
-      "pageCount": 2,
-      "visuals": {
-        "ready": 2,
-        "total": 2
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "整包交付",
-          "value": "12 部（约 540 集 / 980 分钟）",
-          "source": "简历自述"
-        },
-        {
-          "metric": "单分钟全包",
-          "value": "均值约 1,450 元",
-          "source": "简历自述"
-        },
-        {
-          "metric": "承制毛利",
-          "value": "批次全部正向盈利（毛利率超 35%）",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    },
-    {
-      "id": "P4",
-      "name": "《IMMORTAL》4K 欧美写实科幻惊悚短片",
-      "type": "4K 欧美写实科幻惊悚短片",
-      "nature": null,
-      "myRole": "全流程独立制片 · AI 导演",
-      "teamOrSolo": "独立制片",
-      "start": "2026-08",
-      "end": "2026-10",
-      "client": "全流程独立制片探索项目",
-      "inResume": true,
-      "portfolioPages": "P30-P35",
-      "pageCount": 6,
-      "visuals": {
-        "ready": 6,
-        "total": 6
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "成片规格",
-          "value": "4 分 22 秒 · 6 幕 35 镜",
-          "source": "简历自述"
-        },
-        {
-          "metric": "稳态损耗比",
-          "value": "约 1.25:1",
-          "source": "简历自述"
-        },
-        {
-          "metric": "制作形态",
-          "value": "剧本分镜至调色混音单人全流程闭环",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    },
-    {
-      "id": "P5",
-      "name": "微盟双11家电3C商业短片矩阵及淘宝《公关菜鸟》定制视觉",
-      "type": "品牌商业短片与电商定制短剧",
-      "nature": null,
-      "myRole": "AIGC 视效统筹",
-      "teamOrSolo": "团队",
-      "start": "2024-09",
-      "end": "2025-03",
-      "client": "微盟生态 · 淘宝 / 快手",
-      "inResume": false,
-      "portfolioPages": "P36-P39",
-      "pageCount": 4,
-      "visuals": {
-        "ready": 4,
-        "total": 4
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "买量切片",
-          "value": "累计输出 150+ 条",
-          "source": "简历自述"
-        },
-        {
-          "metric": "定制剧播放",
-          "value": "快手 4,305 万+",
-          "source": "简历自述"
-        },
-        {
-          "metric": "正片修改",
-          "value": "大改轮次由 3–4 轮压至 1 轮内",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    },
-    {
-      "id": "P6",
-      "name": "京东 × 快手《重生之我在AI世界当特工》定制短剧（快手 4.2 亿播放）",
-      "type": "赛博科幻商业定制短剧",
-      "nature": null,
-      "myRole": "AIGC 视效统筹",
-      "teamOrSolo": "团队",
-      "start": "2024-03",
-      "end": "2024-06",
-      "client": "京东 × 快手星芒",
-      "inResume": true,
-      "portfolioPages": "P40-P43",
-      "pageCount": 4,
-      "visuals": {
-        "ready": 4,
-        "total": 4
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "全剧体量",
-          "value": "16 集（40+ 镜赛博场景）",
-          "source": "简历自述"
-        },
-        {
-          "metric": "正片播放",
-          "value": "4.2 亿+",
-          "source": "简历自述"
-        },
-        {
-          "metric": "虚拟置景成本",
-          "value": "降至约 1/10（周期缩约 60%）",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    },
-    {
-      "id": "P7",
-      "name": "广汽丰田赛那《旅程与AI，无可替代》系列商业短片",
-      "type": "车企商业短片动态预演与展陈互动",
-      "nature": null,
-      "myRole": "商业视频编导",
-      "teamOrSolo": "团队",
-      "start": "2023-04",
-      "end": "2023-08",
-      "client": "广汽丰田 · 宁德时代",
-      "inResume": true,
-      "portfolioPages": "P44-P46",
-      "pageCount": 3,
-      "visuals": {
-        "ready": 3,
-        "total": 3
-      },
-      "videos": [],
-      "keyData": [
-        {
-          "metric": "拍前定稿",
-          "value": "由 7 天缩至 2 天",
-          "source": "简历自述"
-        },
-        {
-          "metric": "打样置景费",
-          "value": "节省约 50%",
-          "source": "简历自述"
-        },
-        {
-          "metric": "现场实时合成",
-          "value": "稳定率超 98%",
-          "source": "简历自述"
-        }
-      ],
-      "status": "完成"
-    }
-  ],
-  "materials": {
-    "have": 46,
-    "pending": 0,
-    "todo": null,
-    "note": "按逐页明确标出的作品图位统计，概览中重复展示的位置分别计数。头像、二维码和排版示意不计入作品画面。未上网素材的制作进度待补。李果个人简历与 47 页影像作品集（2021—2026 核心项目矩阵与工业化制片总账）。"
-  },
-  "help": {
-    "replyDocUrl": null,
-    "items": [
+  "portfolio": {
+    "pageCount": 45,
+    "projects": [
       {
-        "id": "Q01",
-        "type": "问题",
-        "location": "简历 · 详细版 / 作品集 · 全册总账",
-        "desc": "当前四段履历（网易游戏实习 → 广州蓝色光标商业编导 → 鸣白文化视效统筹 → 深圳不鸣文化 AIGC 精品剧制片组长）与六大代表作的职责递进、数据口径和阅读顺序是否还有需要收紧之处？",
-        "want": "请指出具体段落或页码，并给出针对性修改建议。",
-        "priority": "高",
-        "state": "待回复",
-        "date": "2026-11-27",
-        "replySeen": false,
-        "followUp": null
+        "id": "P1",
+        "name": "《日薪一万，我在博物馆值夜班》（首季豆瓣 7.5 分 AI 悬疑剧）",
+        "type": "中式器物悬疑 AI 精品短剧",
+        "myRole": "项目制片 · 视听统筹",
+        "teamOrSolo": "团队",
+        "start": "2026-02",
+        "end": "2026-08",
+        "client": "深圳不鸣文化 · 红果 / 抖音",
+        "inResume": true,
+        "portfolioPages": "P03-P18",
+        "pageCount": 16,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "豆瓣评分",
+            "value": "7.5 分"
+          },
+          {
+            "metric": "前 3 秒留存",
+            "value": "31% 提升至 54.2%"
+          },
+          {
+            "metric": "承制体量",
+            "value": "第 2–3 季核心批次（含首季试样）"
+          },
+          {
+            "metric": "首轮过审率",
+            "value": "超 95%（损耗比约 1.8:1）"
+          }
+        ]
+      },
+      {
+        "id": "P2",
+        "name": "《予你深情侵入余生》多季自制女频旗舰剧（全系综合热度破 86 亿）",
+        "type": "2.5D 豪门言情 AI 漫剧",
+        "myRole": "项目制片",
+        "teamOrSolo": "团队",
+        "start": "2025-09",
+        "end": "2026-07",
+        "client": "深圳不鸣文化 · 红果 / 抖音",
+        "inResume": true,
+        "portfolioPages": "P19-P25",
+        "pageCount": 7,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "全系综合热度",
+            "value": "破 86 亿"
+          },
+          {
+            "metric": "红果收藏",
+            "value": "716 万"
+          },
+          {
+            "metric": "首轮过审率",
+            "value": "75% 提至 96%+（口型误差 ≤3 帧）"
+          }
+        ]
+      },
+      {
+        "id": "P3",
+        "name": "右豹商业订单池 × 百度 AI 精品漫剧产线",
+        "type": "商业漫剧规模化产线",
+        "myRole": "项目制片",
+        "teamOrSolo": "团队",
+        "start": "2025-05",
+        "end": "2026-05",
+        "client": "深圳不鸣文化 · 右豹 / 百度联盟",
+        "inResume": false,
+        "portfolioPages": "P26-P27",
+        "pageCount": 2,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "整包交付",
+            "value": "12 部（约 540 集 / 980 分钟）"
+          },
+          {
+            "metric": "单分钟全包",
+            "value": "均值约 1,450 元"
+          },
+          {
+            "metric": "承制毛利",
+            "value": "批次全部正向盈利（毛利率超 35%）"
+          }
+        ]
+      },
+      {
+        "id": "P4",
+        "name": "《IMMORTAL》4K 欧美写实科幻惊悚短片",
+        "type": "4K 欧美写实科幻惊悚短片",
+        "myRole": "全流程独立制片 · AI 导演",
+        "teamOrSolo": "独立制片",
+        "start": "2026-08",
+        "end": "2026-10",
+        "client": "全流程独立制片探索项目",
+        "inResume": true,
+        "portfolioPages": "P28-P33",
+        "pageCount": 6,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "成片规格",
+            "value": "4 分 22 秒 · 6 幕 35 镜"
+          },
+          {
+            "metric": "稳态损耗比",
+            "value": "约 1.25:1"
+          },
+          {
+            "metric": "制作形态",
+            "value": "剧本分镜至调色混音单人全流程闭环"
+          }
+        ]
+      },
+      {
+        "id": "P5",
+        "name": "微盟双11家电3C商业短片矩阵及淘宝《公关菜鸟》定制视觉",
+        "type": "品牌商业短片与电商定制短剧",
+        "myRole": "AIGC 视效统筹",
+        "teamOrSolo": "团队",
+        "start": "2024-09",
+        "end": "2025-03",
+        "client": "微盟生态 · 淘宝 / 快手",
+        "inResume": false,
+        "portfolioPages": "P34-P37",
+        "pageCount": 4,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "买量切片",
+            "value": "累计输出 150+ 条"
+          },
+          {
+            "metric": "定制剧播放",
+            "value": "快手 4,305 万+"
+          },
+          {
+            "metric": "正片修改",
+            "value": "大改轮次由 3–4 轮压至 1 轮内"
+          }
+        ]
+      },
+      {
+        "id": "P6",
+        "name": "京东 × 快手《重生之我在AI世界当特工》定制短剧（快手 4.2 亿播放）",
+        "type": "赛博科幻商业定制短剧",
+        "myRole": "AIGC 视效统筹",
+        "teamOrSolo": "团队",
+        "start": "2024-03",
+        "end": "2024-06",
+        "client": "京东 × 快手星芒",
+        "inResume": true,
+        "portfolioPages": "P38-P41",
+        "pageCount": 4,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "全剧体量",
+            "value": "16 集（40+ 镜赛博场景）"
+          },
+          {
+            "metric": "正片播放",
+            "value": "4.2 亿+"
+          },
+          {
+            "metric": "虚拟置景成本",
+            "value": "降至约 1/10（周期缩约 60%）"
+          }
+        ]
+      },
+      {
+        "id": "P7",
+        "name": "广汽丰田赛那《旅程与AI，无可替代》系列商业短片",
+        "type": "车企商业短片动态预演与展陈互动",
+        "myRole": "商业视频编导",
+        "teamOrSolo": "团队",
+        "start": "2023-04",
+        "end": "2023-08",
+        "client": "广汽丰田 · 宁德时代",
+        "inResume": true,
+        "portfolioPages": "P42-P44",
+        "pageCount": 3,
+        "videos": [],
+        "keyData": [
+          {
+            "metric": "拍前定稿",
+            "value": "由 7 天缩至 2 天"
+          },
+          {
+            "metric": "打样置景费",
+            "value": "节省约 50%"
+          },
+          {
+            "metric": "现场实时合成",
+            "value": "稳定率超 98%"
+          }
+        ]
       }
     ]
-  },
-  "changelog": [
-    {
-      "time": "2026-12-01T18:23:47+08:00",
-      "change": "精修双版简历（纯《予你深情》项目拆分、右豹划归工作经历、SDXL 2.5D LoRA校准与移除2026未完年奖项）"
-    },
-    {
-      "time": "2026-12-01T16:15:07+08:00",
-      "change": "同步通过验收的双版简历定稿（单段核心优势、岗位调研能力小标题与板书2主3副项目矩阵）"
-    },
-    {
-      "time": "2026-11-30T02:15:00+08:00",
-      "change": "全量同步最新 47 页精修影像作品集（P01—P47，2.5K Retina WebP 极速加载版）：含《日薪一万，我在博物馆值夜班》（新增 50 镜标准考题盲测与前 3 秒留存衰减复盘）、《予你深情侵入余生》与右豹 540 集产线（新增核心资产内控与外包门禁）、《IMMORTAL》4K 出海短片、微盟双 11 与《公关菜鸟》、京东《AI特工》、广汽丰田赛那与宁德时代车展六大专章及 P47 四年半工业化交付总账。"
-    },
-    {
-      "time": "2026-11-27T18:20:00+08:00",
-      "change": "将第二章收敛聚焦为右豹 12 部（560 集）精品漫剧量产专章；校准广州蓝色光标市场顾问有限公司工商全称、模型上线时间线与全站标点规范。"
-    },
-    {
-      "time": "2026-11-27T17:30:00+08:00",
-      "change": "将简历中的传统 TVC 表述统一替换为商业短片与商业广告，同步全站版本与纯文本。"
-    },
-    {
-      "time": "2026-11-27T17:19:00+08:00",
-      "change": "替换线上简历（一页简版、详细版与整套预览）为最新定稿版本，同步更新全文与监控数据。"
-    }
-  ]
+  }
 }
