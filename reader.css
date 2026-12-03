@@ -497,9 +497,6 @@ body[data-reading=paper] #reading-flow{display:none}
 .rr-next-copy{display:grid;gap:3px;min-width:0}
 .rr-next-copy strong{font-size:16px;color:var(--ui-ink)}
 .rr-next-copy span{font-size:13.5px;color:var(--ui-muted)}
-.rr-next-btns{display:flex;align-items:center;gap:10px;flex:none}
-.rr-btn-secondary{border:1px solid var(--ui-line)!important;background:var(--ui-bg)!important}
-.rr-btn-secondary:hover{background:var(--ui-wash)!important;border-color:var(--ui-active)!important}
 .ai-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
 @media(max-width:710px){
  .rr-layout{padding:16px 13px 32px}
@@ -507,7 +504,6 @@ body[data-reading=paper] #reading-flow{display:none}
  .rf-sheet{padding:19px 15px;border-radius:9px}.rf-id h2{font-size:29px}
  .rf-info{padding:12px;gap:8px 11px}.rf-info dd{font-size:15px}.rf-info [data-contact=email],.rf-info [data-contact=portfolio]{grid-column:1/-1}.rf-section h3{font-size:22px}.rf-sheet{line-height:1.75}.rf-section{padding-top:16px}
  .rr-next-work{flex-direction:column;align-items:stretch;padding:16px}
- .rr-next-btns{flex-direction:column;width:100%}
  .rr-next-work .ui-action{width:100%}
 }
 @page{size:A4 portrait;margin:0}
