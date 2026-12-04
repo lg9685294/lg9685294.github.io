@@ -7,7 +7,7 @@
   function applyFilter(key) {
     let shown = 0;
     for (const row of rows) {
-      const match = key === "all" || (key === "direct" ? row.dataset.tag === "direct" : row.dataset.ch === key);
+      const match = key === "all" || (key === "done" ? row.dataset.status === "done" : key === "direct" ? row.dataset.tag === "direct" : row.dataset.ch === key);
       row.hidden = !match;
       if (match) shown++;
     }
