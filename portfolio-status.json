@@ -18,13 +18,13 @@
     }
   },
   "site": {
-    "version": "seedRev55-P48-ch3-resume-sync-v1",
-    "updatedAt": "2026-12-12T20:32:33+08:00",
+    "version": "seedRev56-P41-resume-aligned-v1",
+    "updatedAt": "2026-12-12T21:03:26+08:00",
     "pages": {
       "resumeDetail": "https://lg9685294.github.io/resume/detail/",
       "resumePdf": "https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-%E7%91%9E%E5%A3%AB%E5%8F%8C%E6%A0%8F2%E9%A1%B5%E7%89%88.pdf",
       "portfolio": "https://lg9685294.github.io/portfolio/",
-      "portfolioPdf": "https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P48%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf",
+      "portfolioPdf": "https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P41%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf",
       "revisionPlan": "https://lg9685294.github.io/plan/",
       "fullText": "https://lg9685294.github.io/portfolio.txt",
       "llms": "https://lg9685294.github.io/llms.txt",
@@ -123,7 +123,7 @@
     ]
   },
   "portfolio": {
-    "pageCount": 48,
+    "pageCount": 41,
     "projects": [
       {
         "id": "P1",
@@ -242,34 +242,6 @@
         ]
       },
       {
-        "id": "P5",
-        "name": "微盟双11家电3C商业短片矩阵及淘宝《公关菜鸟》定制视觉",
-        "type": "品牌商业短片与电商定制短剧",
-        "myRole": "AIGC 视效统筹",
-        "teamOrSolo": "团队",
-        "start": "2024-09",
-        "end": "2025-03",
-        "client": "微盟生态 · 淘宝 / 快手",
-        "inResume": false,
-        "portfolioPages": "P33-P37",
-        "pageCount": 5,
-        "videos": [],
-        "keyData": [
-          {
-            "metric": "买量切片",
-            "value": "累计输出 150+ 条（千川过审 >98%）"
-          },
-          {
-            "metric": "定制剧播放",
-            "value": "快手 4,305 万+"
-          },
-          {
-            "metric": "正片修改",
-            "value": "大改轮次由 3–4 轮压至 1 轮内"
-          }
-        ]
-      },
-      {
         "id": "P6",
         "name": "京东 × 快手《重生之我在AI世界当特工》定制短剧（快手 4.2 亿播放）",
         "type": "赛博科幻商业定制短剧",
@@ -279,8 +251,8 @@
         "end": "2024-06",
         "client": "京东 × 快手星芒",
         "inResume": true,
-        "portfolioPages": "P38-P42",
-        "pageCount": 5,
+        "portfolioPages": "P33-P36",
+        "pageCount": 4,
         "videos": [],
         "keyData": [
           {
@@ -300,15 +272,15 @@
       {
         "id": "P7",
         "name": "广汽丰田赛那《旅程与AI，无可替代》系列商业短片",
-        "type": "车企商业短片动态预演与展陈互动",
+        "type": "车企商业短片动态预演与实拍转绘",
         "myRole": "商业视频编导",
         "teamOrSolo": "团队",
         "start": "2023-04",
         "end": "2023-08",
-        "client": "广汽丰田 · 宁德时代",
+        "client": "广汽丰田赛那",
         "inResume": true,
-        "portfolioPages": "P43-P46",
-        "pageCount": 4,
+        "portfolioPages": "P37-P39",
+        "pageCount": 3,
         "videos": [],
         "keyData": [
           {
@@ -320,8 +292,8 @@
             "value": "节省约 50%"
           },
           {
-            "metric": "现场实时合成",
-            "value": "宁德时代车展稳定率逾 99%"
+            "metric": "矩阵物料交付",
+            "value": "40+ 套 Retainer 物料（0 畸变锁车线）"
           }
         ]
       }
@@ -329,7 +301,7 @@
   },
   "revisionPlan": {
     "url": "https://lg9685294.github.io/plan/",
-    "coreVerdict": "全册 48 页已完成黑红视觉统一定稿与全量界面质检：第 1–2 章保留高密度交付证据链，第 3 章《IMMORTAL》由 9 页精简为 5 页（P28 开篇总览 + 4 页差异化版式 Vibe Coding 工具闭环，去假二开与术语穿帮），第 4–6 章保持黑红 S 级精炼交付与 P48 尾页个人档案收尾。",
+    "coreVerdict": "全册由 48 页精简至 41 页，与 2 页详细版简历五大核心项目严格 1:1 对齐：第 1–2 章保留《博物馆值夜班》与《予你深情》/右豹产线高密交付证据链，第 3 章《IMMORTAL》聚焦 4 套自建 Vibe Coding 极简工作台，第 4 章收敛为京东×快手《重生之我在AI世界当特工》4 页（剔除晦涩旧第 40 页），第 5 章聚焦广汽丰田赛那 3 页及总账/个人档案收尾。",
     "rules": [
       {
         "code": "铁律 01",
@@ -365,7 +337,7 @@
     "batches": [
       {
         "badge": "第一批 · P01–P27（27 页）封面目录与前两章代表作定稿",
-        "title": "封面目录 + 第 1 章《博物馆值夜班》17 页 + 第 2 章《予你深情》与右豹产线 8 页",
+        "title": "封面 5 席目录 + 第 1 章《博物馆值夜班》17 页 + 第 2 章《予你深情》与右豹产线 8 页",
         "pages": [
           1,
           2,
@@ -395,11 +367,11 @@
           26,
           27
         ],
-        "note": "包含新增 P05 16 部竞品 A4 归档、P09 六类开篇钩子系统、P14 24 镜手绘分镜与 A4 派产工单、P15 273 节点加密画布及第 2 章商业漫剧产线闭环。"
+        "note": "目录页重排为与简历 1:1 对应的 5 席 3D 弧幕海报墙；前两章保留竞品归档、钩子系统、24 镜手绘分镜、273 节点画布及右豹产线止损闭环。"
       },
       {
         "badge": "第二批 · P28–P32（5 页）第三章《IMMORTAL》Vibe Coding 精简重构",
-        "title": "由原 9 页精简为 5 页：开篇总览 + 四大自建 Vibe Coding 工具原型与差异化版式",
+        "title": "开篇总览 + 四大自建 Vibe Coding 极简本地工作台与差异化版式",
         "pages": [
           28,
           29,
@@ -407,11 +379,11 @@
           31,
           32
         ],
-        "note": "统一为自建轻量工具原型（Sci-Fi Scout / ScriptFlow / ShotRouter / MasterQC），修正 COPPA/20 CPS/45Hz 低频/时码/DaVinci Color 页等穿帮，4 页版式骨架与红玻璃焦点位置各不相同。"
+        "note": "统一为自建轻量工具原型（Sci-Fi Scout / ScriptFlow / ShotRouter / MasterQC）搭载 AI 模型串联立项至母带，4 页版式骨架与红玻璃焦点位置各不相同。"
       },
       {
-        "badge": "第三批 · P33–P48（16 页）商业/定制剧/车企案例与收官档案",
-        "title": "微盟双 11 ×《公关菜鸟》+ 京东《AI 特工》+ 广汽丰田/宁德时代 + 工业化总账与尾页个人档案",
+        "badge": "第三批 · P33–P41（9 页）京东特工、广汽丰田赛那与收官档案",
+        "title": "第 4 章京东《AI 特工》4 页 + 第 5 章广汽丰田赛那 3 页 + 五大代表作总账与尾页个人档案",
         "pages": [
           33,
           34,
@@ -421,16 +393,9 @@
           38,
           39,
           40,
-          41,
-          42,
-          43,
-          44,
-          45,
-          46,
-          47,
-          48
+          41
         ],
-        "note": "全部完成黑红统一与 AE/ComfyUI/DaVinci 真实软件界面穿帮专项修复，P48 个人档案收尾。"
+        "note": "整体剔除微盟双 11 /《公关菜鸟》5 页、宁德时代 1 页及晦涩的旧第 40 页，同步更新章节编号、三/二段式顶部导航与五大代表作收官总账。"
       }
     ],
     "items": [
@@ -444,11 +409,11 @@
       },
       {
         "page": "P02",
-        "title": "代表作品目录 · 六大核心项目正式海报 3D 弧幕索引墙",
-        "tag": "黑红定稿 · 老师点名 01:18 已落地",
+        "title": "代表作品目录 · 五大核心项目正式海报 3D 弧幕索引墙",
+        "tag": "黑红定稿 · 与简历五大代表作 1:1 同步",
         "pageUrl": "https://lg9685294.github.io/plan/#p02",
-        "teacherComment": "回应老师 01:18「严禁裸 AI 单图充作品，须呈现正式发行海报与作品形态」点名意见。",
-        "modificationPlan": "已落地黑红 3D 弧幕 7 席官方高清宣发海报墙（《博物馆值夜班》C 位 + 6 部代表作对称排布），彻底撤换早期裸图截屏。"
+        "teacherComment": "回应老师 01:18「严禁裸 AI 单图充作品，须呈现正式发行海报与作品形态」意见，并按用户要求与 2 页详细版简历严格 1:1 同步。",
+        "modificationPlan": "已落地黑红 3D 弧幕 5 席官方高清宣发海报墙（《博物馆值夜班》C 位 +《予你深情》《IMMORTAL》《重生之我在AI世界当特工》《广汽丰田赛那》对称排布）。"
       },
       {
         "page": "P03",
@@ -692,130 +657,74 @@
       },
       {
         "page": "P33",
-        "title": "代表作四 · 微盟双 11 家电 3C 矩阵 × 淘宝《公关菜鸟》商业视效开篇",
-        "tag": "S级黑红终版 · 已定稿上线",
+        "title": "代表作四 · 京东 × 快手星芒《重生之我在AI世界当特工》开篇总览",
+        "tag": "S级黑红终版 · 已重编为第四部分",
         "pageUrl": "https://lg9685294.github.io/plan/#p33",
-        "teacherComment": "统一黑红视觉开篇，以真实双 11 投放与淘宝定制短剧实证替代纯文字卡。",
-        "modificationPlan": "已落地 S 级黑红大视觉开篇，完整呈现 2024.09–2025.03 商业短片矩阵与定制剧核心战绩。"
-      },
-      {
-        "page": "P34",
-        "title": "商业反讲与 48h 动态预演锁镜 · 需求拆解、拍前锁镜与千川 80+ 拆条",
-        "tag": "S级黑红终版 · 已定稿上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p34",
-        "teacherComment": "压减文字框，突出 48h 动态预演把大改从 3–4 轮压至 1 轮内的业务价值。",
-        "modificationPlan": "已落地 S 级黑红单页：串联商业 Brief 拆解、48h 动态预演锁镜对照与千川批量拆条闭环。"
-      },
-      {
-        "page": "P35",
-        "title": "3C 硬件蒙版冻结与微距流光控制 · 真机零畸变分层保真管线",
-        "tag": "S级黑红终版 · 已拆页上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p35",
-        "teacherComment": "将硬件保真与 Mocha 跟踪拆为独立两页，讲透电商 3C 硬件结构零畸变解法。",
-        "modificationPlan": "已落地 S 级黑红单页：呈现 3C 真机静态蒙版冻结、动态流光与工业微距光影分层控制。"
-      },
-      {
-        "page": "P36",
-        "title": "Mocha 亚像素跟踪与真标无损回贴 · AE 2024 平面跟踪与 1.8× 四角锁点核验",
-        "tag": "S级黑红终版 · 界面穿帮已修复",
-        "pageUrl": "https://lg9685294.github.io/plan/#p36",
-        "teacherComment": "放大 AE + Mocha 平面跟踪实机工程窗，并清除标题栏泄露、手机默认素材名与空 Tracker 穿帮。",
-        "modificationPlan": "已落地 S 级黑红终版，并修复 AE 标题脱敏、素材箱命名（25.00 fps / 32 bpc / EXR + AI）、Tracker 参数填充及主视口/放大镜同步。"
-      },
-      {
-        "page": "P37",
-        "title": "《公关菜鸟》12 套换装预演与爽点挂车 · ComfyUI 锁骨相预演与 4,305 万闭环",
-        "tag": "S级黑红终版 · 界面穿帮已修复",
-        "pageUrl": "https://lg9685294.github.io/plan/#p37",
-        "teacherComment": "保留快手播放实拍与 ComfyUI 工作台，修正采样参数与 OpenPose 姿态穿帮。",
-        "modificationPlan": "已落地 S 级黑红终版，并修复 ComfyUI denoise: 1.00、将 OpenPose 骨架改为匹配预览图的坐姿低头持文件姿态及同步精修 Prompt。"
-      },
-      {
-        "page": "P38",
-        "title": "代表作五 · 京东 × 快手星芒《重生之我在AI世界当特工》开篇总览",
-        "tag": "S级黑红终版 · 已定稿上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p38",
-        "teacherComment": "统一黑红视觉开篇，以快手星芒正片形态与 4.2 亿战报奠定定制剧体量认知。",
+        "teacherComment": "与详细版简历 5 大核心项目 1:1 对齐，删除未单列项目并重编为第四部分，以快手星芒正片形态与 4.2 亿战报奠定定制剧体量认知。",
         "modificationPlan": "已落地 S 级黑红大视觉开篇，锁定 2024.03–06 16 集科幻定制剧视效统筹边界。"
       },
       {
-        "page": "P39",
+        "page": "P34",
         "title": "实拍绿幕驻组场记与 4h 前店后厂 · 影棚机位焦段光位采集闭环",
-        "tag": "S级黑红终版 · 已拆页上线",
+        "tag": "S级黑红终版 · 精简为三步清晰链路",
+        "pageUrl": "https://lg9685294.github.io/plan/#p34",
+        "teacherComment": "按用户指令砍掉晦涩难懂的旧第 40 页（灭点反推绘景页），聚焦清晰的驻组场记与前店后厂协同流程。",
+        "modificationPlan": "已落地 S 级黑红单页并同步更新三段式章节导航：呈现绿幕驻组跟机、机位焦段光位场记同步与 4h 极速出图回传链路。"
+      },
+      {
+        "page": "P35",
+        "title": "三层绿幕光学合成与零白边咬合 · AE 2024 Roto 3.0 精抠与 6.5px 辉光反包",
+        "tag": "S级黑红终版 · 界面穿帮已修复",
+        "pageUrl": "https://lg9685294.github.io/plan/#p35",
+        "teacherComment": "放大 AE 三层合成工程窗，消除手机素材名、帧率及绿幕标签与画面自相矛盾的穿帮，并承接删页后的顺滑三步节奏。",
+        "modificationPlan": "已落地 S 级黑红终版，修复 AE 工程为 A012C004.mov / 25.00 fps / S11_HoloCube 并更新三段式顶部导航。"
+      },
+      {
+        "page": "P36",
+        "title": "618 真机植入、双空间套底与 4.2 亿总账 · 棚拍真机流光、达芬奇套底与官方战报",
+        "tag": "S级黑红终版 · 界面穿帮已修复",
+        "pageUrl": "https://lg9685294.github.io/plan/#p36",
+        "teacherComment": "保留真机实拍与破 4 亿官方战报，修复达芬奇双空间截图停在 Photo 页且色轮归零的穿帮。",
+        "modificationPlan": "已落地 S 级黑红终版，重构达芬奇 Nodes 5 节点调色图、未削顶直方图与非默认 6500K 冷青色轮参数并同步章节编号。"
+      },
+      {
+        "page": "P37",
+        "title": "代表作五 · 广汽丰田赛那《旅程与AI，无可替代》商业短片开篇",
+        "tag": "S级黑红终版 · 聚焦广汽丰田赛那单项目",
+        "pageUrl": "https://lg9685294.github.io/plan/#p37",
+        "teacherComment": "按用户要求与详细版简历严格同步：剔除宁德时代副案例，聚焦 2023.04–08 广汽丰田赛那初代 AIGC 商业短片。",
+        "modificationPlan": "已落地纯广汽丰田赛那黑红开篇：更新标题、2023.04–08 角色口径、四大核心战果（7 天→2 天 / -50% 费用 / 0 畸变 / 40+ 套物料）及零重复赛那正片剧照。"
+      },
+      {
+        "page": "P38",
+        "title": "2023 初代 SD 1.5 锁车线与 PPM 动态预演 · 7 天→2 天拍前定稿提效",
+        "tag": "S级黑红终版 · 已重编为第五部分",
+        "pageUrl": "https://lg9685294.github.io/plan/#p38",
+        "teacherComment": "还原 2023 年初代 MJ + SD 1.5 ControlNet 锁车线动态预演链路，同步清理顶部导航多余项目。",
+        "modificationPlan": "已落地 S 级黑红单页：完整展示广汽丰田赛那车线锁定预演与 PPM 定稿提效 71% 过程（二段式顶部导航）。"
+      },
+      {
+        "page": "P39",
+        "title": "预演机位实拍转绘咬合与官宣三联 · 同机位棚拍对齐与官宣成片交付",
+        "tag": "S级黑红终版 · 已重编为第五部分",
         "pageUrl": "https://lg9685294.github.io/plan/#p39",
-        "teacherComment": "拆页突出驻组前店后厂协同流程与现场实拍参数同步机制。",
-        "modificationPlan": "已落地 S 级黑红单页：呈现绿幕驻组跟机、机位焦段光位场记同步与 4h 极速出图回传链路。"
+        "teacherComment": "呈现动态预演到实拍机位咬合及最终官宣发布闭环，节省置景费约 50%。",
+        "modificationPlan": "已落地 S 级黑红单页：展示预演帧与实拍成片机位咬合对照、官宣三联交付实证及 40+ 套 Retainer 长尾复用闭环。"
       },
       {
         "page": "P40",
-        "title": "灭点反推 SDXL 40 镜赛博绘景 · 透视对齐与 2024 代际工具链实证",
-        "tag": "S级黑红终版 · 已拆页上线",
+        "title": "工业化总账 · 2021–2026 四年半五阶跃迁与五大核心代表作交付能力",
+        "tag": "S级黑红终版 · 五大代表作收官总账",
         "pageUrl": "https://lg9685294.github.io/plan/#p40",
-        "teacherComment": "严锁 2024 年代际工具边界，直观展示透视灭点反推与 40 镜赛博绘景批量交付。",
-        "modificationPlan": "已落地 S 级黑红单页：呈现机位透视灭点反求 + SDXL ControlNet 40 镜赛博绘景批量定标。"
+        "teacherComment": "精简与简历重复文字，同步收敛为与详细版简历 1:1 对应的五大核心代表作全景及四套 Vibe Coding 极简工作台方法论。",
+        "modificationPlan": "已落地 S 级黑红终章总账页：收敛为 CH 01–05 五大代表作全景（2+3 非对称布局）与 Vibe Coding 工程化方法论总账。"
       },
       {
         "page": "P41",
-        "title": "三层绿幕光学合成与零白边咬合 · AE 2024 Roto 3.0 精抠与 6.5px 辉光反包",
-        "tag": "S级黑红终版 · 界面穿帮已修复",
-        "pageUrl": "https://lg9685294.github.io/plan/#p41",
-        "teacherComment": "放大 AE 三层合成工程窗，消除手机素材名、帧率及绿幕标签与画面自相矛盾的穿帮。",
-        "modificationPlan": "已落地 S 级黑红终版，并修复 AE 工程为 A012C004.mov / 25.00 fps / S11_HoloCube，统一单帧实拍视口与 Roto 3.0 匹配的 Refine Edge Matte + Light Wrap 面板。"
-      },
-      {
-        "page": "P42",
-        "title": "618 真机植入、双空间套底与 4.2 亿总账 · 棚拍真机流光、达芬奇套底与官方战报",
-        "tag": "S级黑红终版 · 界面穿帮已修复",
-        "pageUrl": "https://lg9685294.github.io/plan/#p42",
-        "teacherComment": "保留真机实拍与破 4 亿官方战报，修复达芬奇双空间截图停在 Photo 页且色轮归零的穿帮。",
-        "modificationPlan": "已落地 S 级黑红终版，并将达芬奇双空间截图重构为 Nodes 5 节点调色图、未削顶直方图与非默认 6500K 冷青色轮参数。"
-      },
-      {
-        "page": "P43",
-        "title": "代表作六 · 广汽丰田赛那《旅程与AI》× 宁德时代广州车展互动开篇",
-        "tag": "S级黑红终版 · 已定稿上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p43",
-        "teacherComment": "严锁 2023 初代 AIGC 工具代际，统一黑红大视觉开篇与客户背书。",
-        "modificationPlan": "已落地 S 级黑红开篇：并列广汽丰田官宣成片与宁德时代 2023 广州车展互动大屏背书。"
-      },
-      {
-        "page": "P44",
-        "title": "2023 初代 SD 1.5 锁车线与 PPM 动态预演 · 7 天→2 天拍前定稿提效",
-        "tag": "S级黑红终版 · 已拆页上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p44",
-        "teacherComment": "拆页还原 2023 年初代 MJ + SD 1.5 ControlNet 锁车线动态预演链路。",
-        "modificationPlan": "已落地 S 级黑红单页：完整展示广汽丰田赛那车线锁定预演与 PPM 定稿提效 71% 过程。"
-      },
-      {
-        "page": "P45",
-        "title": "预演机位实拍转绘咬合与官宣三联 · 同机位棚拍对齐与官宣成片交付",
-        "tag": "S级黑红终版 · 已拆页上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p45",
-        "teacherComment": "呈现动态预演到实拍机位咬合及最终官宣发布闭环，节省置景费约 50%。",
-        "modificationPlan": "已落地 S 级黑红单页：展示预演帧与实拍成片机位咬合对照及官宣三联交付实证。"
-      },
-      {
-        "page": "P46",
-        "title": "宁德时代车展 6 套奇观换脸底片工程 · 45° 漫射光与领口净空底片规范",
-        "tag": "S级黑红终版 · 已定稿上线",
-        "pageUrl": "https://lg9685294.github.io/plan/#p46",
-        "teacherComment": "突出车展高并发互动底片的光学拍摄与合成容错规范。",
-        "modificationPlan": "已落地 S 级黑红单页：展示 6 套奇观底片光影参数规范（45° 漫射光 / 偏转 <15° / 领口净空）与现场高稳定率实拍。"
-      },
-      {
-        "page": "P47",
-        "title": "工业化总账 · 2021–2026 四年半五阶跃迁与三盘成本工业化交付能力",
-        "tag": "S级黑红终版 · 工业化总账收官",
-        "pageUrl": "https://lg9685294.github.io/plan/#p47",
-        "teacherComment": "精简与简历重复的段落文字，以阶段跃迁矩阵与三盘实产总账视觉收官。",
-        "modificationPlan": "已落地 S 级黑红终章总账页：收束网易游戏→蓝色光标→鸣白文化→深圳不鸣→独立探索五阶跃迁与核心方法论资产。"
-      },
-      {
-        "page": "P48",
         "title": "个人详情页 · 4 年+全链路履历、三盘战绩与联系方式",
         "tag": "尾页个人档案 · 按用户指令移至末页",
-        "pageUrl": "https://lg9685294.github.io/plan/#p48",
-        "teacherComment": "按用户指令从第 2 页移至全册末页，作为面试收尾与联系方式行动指引。",
+        "pageUrl": "https://lg9685294.github.io/plan/#p41",
+        "teacherComment": "按用户指令从第 2 页移至全册末页（P41），作为面试收尾与联系方式行动指引。",
         "modificationPlan": "已落地黑红尾页个人档案：集中呈现四段核心经历、三盘核心数据、工具栈与手机/邮箱/在线作品集入口。"
       }
     ]
