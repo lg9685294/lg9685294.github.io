@@ -18,8 +18,8 @@
     }
   },
   "site": {
-    "version": "seedRev54-P48-ch3-vibecoding-5p-v1",
-    "updatedAt": "2026-12-12T20:23:34+08:00",
+    "version": "seedRev55-P48-ch3-resume-sync-v1",
+    "updatedAt": "2026-12-12T20:32:33+08:00",
     "pages": {
       "resumeDetail": "https://lg9685294.github.io/resume/detail/",
       "resumePdf": "https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-%E7%91%9E%E5%A3%AB%E5%8F%8C%E6%A0%8F2%E9%A1%B5%E7%89%88.pdf",
@@ -102,7 +102,7 @@
       "P7"
     ],
     "skills": [
-      "AI 工具与工作流：24h 新模型盲测调度（Seedance 2.0 / 2.5、可灵 2.5 / 3.0、Veo 3.1、Midjourney、Runway）；ComfyUI（Flux / SDXL 角色 LoRA 训练、ControlNet、IP-Adapter、局部重绘）与 Blender 三维白模锁轴，制定角色一致性与单镜情绪提示词规范",
+      "AI 工具与工作流：24h 新模型盲测调度（Seedance 2.0 / 2.5、可灵 2.5 / 3.0、Veo 3.1、Midjourney、Runway）；ComfyUI（Flux / SDXL 角色 LoRA 训练、ControlNet、IP-Adapter、局部重绘）与 Blender 三维白模锁轴，制定角色一致性与单镜情绪提示词规范；Vibe Coding 极简创作工作台搭建",
       "编导与后期：选题评估、剧本改编、开篇强留存设计、分镜视听语言、表演指导与干声前置定剪；PR/AE/PS/达芬奇调色混音",
       "团队组建与制片统筹：0→1 组建 5 人团队与 SOP 带教、排期预算与单分钟成本核算，编剧 / 配音 / 后期 / 外部画师 / 投放跨部门统筹"
     ],
@@ -215,9 +215,9 @@
       },
       {
         "id": "P4",
-        "name": "《IMMORTAL》4K 欧美写实科幻惊悚短片",
-        "type": "4K 欧美写实科幻惊悚短片",
-        "myRole": "独立制片 · 离职个人探索",
+        "name": "《IMMORTAL》4K 欧美写实科幻先导片",
+        "type": "4K 欧美写实科幻先导片（Vibe Coding 闭环）",
+        "myRole": "独立制片 · AI 导演（离职个人项目）",
         "teamOrSolo": "独立制片",
         "start": "2026-08",
         "end": "2026-10",
@@ -236,8 +236,8 @@
             "value": "约 1.25:1"
           },
           {
-            "metric": "制作形态",
-            "value": "剧本分镜至调色混音单人全流程闭环"
+            "metric": "创作方式",
+            "value": "Vibe Coding 四套极简本地工作台搭载 AI 模型串联全链路"
           }
         ]
       },
