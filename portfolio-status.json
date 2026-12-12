@@ -18,13 +18,13 @@
     }
   },
   "site": {
-    "version": "seedRev56-P41-resume-aligned-v1",
-    "updatedAt": "2026-12-12T21:03:26+08:00",
+    "version": "seedRev57-P40-trim-p40-v1",
+    "updatedAt": "2026-12-12T21:13:46+08:00",
     "pages": {
       "resumeDetail": "https://lg9685294.github.io/resume/detail/",
       "resumePdf": "https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-%E7%91%9E%E5%A3%AB%E5%8F%8C%E6%A0%8F2%E9%A1%B5%E7%89%88.pdf",
       "portfolio": "https://lg9685294.github.io/portfolio/",
-      "portfolioPdf": "https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P41%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf",
+      "portfolioPdf": "https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P40%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf",
       "revisionPlan": "https://lg9685294.github.io/plan/",
       "fullText": "https://lg9685294.github.io/portfolio.txt",
       "llms": "https://lg9685294.github.io/llms.txt",
@@ -123,7 +123,7 @@
     ]
   },
   "portfolio": {
-    "pageCount": 41,
+    "pageCount": 40,
     "projects": [
       {
         "id": "P1",
@@ -301,7 +301,7 @@
   },
   "revisionPlan": {
     "url": "https://lg9685294.github.io/plan/",
-    "coreVerdict": "全册由 48 页精简至 41 页，与 2 页详细版简历五大核心项目严格 1:1 对齐：第 1–2 章保留《博物馆值夜班》与《予你深情》/右豹产线高密交付证据链，第 3 章《IMMORTAL》聚焦 4 套自建 Vibe Coding 极简工作台，第 4 章收敛为京东×快手《重生之我在AI世界当特工》4 页（剔除晦涩旧第 40 页），第 5 章聚焦广汽丰田赛那 3 页及总账/个人档案收尾。",
+    "coreVerdict": "全册收敛至 40 页，与 2 页详细版简历五大核心项目严格 1:1 对齐：第 1–2 章保留《博物馆值夜班》与《予你深情》/右豹产线高密交付证据链，第 3 章《IMMORTAL》聚焦 4 套自建 Vibe Coding 极简工作台，第 4 章收敛为京东×快手《重生之我在AI世界当特工》4 页，第 5 章聚焦广汽丰田赛那 3 页，剔除重复的总账过渡页并由 P40 个人档案直接收尾。",
     "rules": [
       {
         "code": "铁律 01",
@@ -382,8 +382,8 @@
         "note": "统一为自建轻量工具原型（Sci-Fi Scout / ScriptFlow / ShotRouter / MasterQC）搭载 AI 模型串联立项至母带，4 页版式骨架与红玻璃焦点位置各不相同。"
       },
       {
-        "badge": "第三批 · P33–P41（9 页）京东特工、广汽丰田赛那与收官档案",
-        "title": "第 4 章京东《AI 特工》4 页 + 第 5 章广汽丰田赛那 3 页 + 五大代表作总账与尾页个人档案",
+        "badge": "第三批 · P33–P40（8 页）京东特工、广汽丰田赛那与尾页个人档案",
+        "title": "第 4 章京东《AI 特工》4 页 + 第 5 章广汽丰田赛那 3 页 + P40 尾页个人档案",
         "pages": [
           33,
           34,
@@ -392,10 +392,9 @@
           37,
           38,
           39,
-          40,
-          41
+          40
         ],
-        "note": "整体剔除微盟双 11 /《公关菜鸟》5 页、宁德时代 1 页及晦涩的旧第 40 页，同步更新章节编号、三/二段式顶部导航与五大代表作收官总账。"
+        "note": "剔除微盟双 11 /《公关菜鸟》5 页、宁德时代 1 页、晦涩旧页及重复总账页，结构直落尾页个人档案收束。"
       }
     ],
     "items": [
@@ -713,18 +712,10 @@
       },
       {
         "page": "P40",
-        "title": "工业化总账 · 2021–2026 四年半五阶跃迁与五大核心代表作交付能力",
-        "tag": "S级黑红终版 · 五大代表作收官总账",
-        "pageUrl": "https://lg9685294.github.io/plan/#p40",
-        "teacherComment": "精简与简历重复文字，同步收敛为与详细版简历 1:1 对应的五大核心代表作全景及四套 Vibe Coding 极简工作台方法论。",
-        "modificationPlan": "已落地 S 级黑红终章总账页：收敛为 CH 01–05 五大代表作全景（2+3 非对称布局）与 Vibe Coding 工程化方法论总账。"
-      },
-      {
-        "page": "P41",
         "title": "个人详情页 · 4 年+全链路履历、三盘战绩与联系方式",
-        "tag": "尾页个人档案 · 按用户指令移至末页",
-        "pageUrl": "https://lg9685294.github.io/plan/#p41",
-        "teacherComment": "按用户指令从第 2 页移至全册末页（P41），作为面试收尾与联系方式行动指引。",
+        "tag": "尾页个人档案 · 直接收束全册",
+        "pageUrl": "https://lg9685294.github.io/plan/#p40",
+        "teacherComment": "删除重复概括的工业化总账过渡页后，由个人档案直接收束全册末页（P40），强化面试收尾与联系指引。",
         "modificationPlan": "已落地黑红尾页个人档案：集中呈现四段核心经历、三盘核心数据、工具栈与手机/邮箱/在线作品集入口。"
       }
     ]

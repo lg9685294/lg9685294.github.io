@@ -1,16 +1,16 @@
-# 李果（AIGC 精品剧制片主管｜导演向 AI 视频主管）— 2页详细版简历、41页作品集与逐页修改方案
+# 李果（AIGC 精品剧制片主管｜导演向 AI 视频主管）— 2页详细版简历、40页作品集与逐页修改方案
 
-> 本站包含核心求职材料（2 页详细版个人简历 + 41 页 AIGC 视频向作品集 P01–P41）及导师审阅后的 41 页逐页页边修改方案与总结。供老师审阅及 AI 直接读取全量文本与图片。
+> 本站包含核心求职材料（2 页详细版个人简历 + 40 页 AIGC 视频向作品集 P01–P40）及导师审阅后的 40 页逐页页边修改方案与总结。供老师审阅及 AI 直接读取全量文本与图片。
 
 ## 核心入口
-- [2页详细版个人简历（含41页作品集语义索引）](https://lg9685294.github.io/resume/detail/)
+- [2页详细版个人简历（含40页作品集语义索引）](https://lg9685294.github.io/resume/detail/)
 - [2页详细版个人简历（矢量 PDF）](https://lg9685294.github.io/resume/%E6%9D%8E%E6%9E%9C-%E8%AF%A6%E7%BB%86%E7%89%88%E7%AE%80%E5%8E%86-%E7%91%9E%E5%A3%AB%E5%8F%8C%E6%A0%8F2%E9%A1%B5%E7%89%88.pdf)
-- [41页影像作品集（高清画册）](https://lg9685294.github.io/portfolio/)
-- [41页影像作品集（原版双端审阅 PDF）](https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P41%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf)
-- [41页作品集逐页修改方案（页边对照 + 最后一页总结）](https://lg9685294.github.io/plan/)
-- [简历+41页作品集+修改方案单文件全量纯文本](https://lg9685294.github.io/llms-full.txt)
+- [40页影像作品集（高清画册）](https://lg9685294.github.io/portfolio/)
+- [40页影像作品集（原版双端审阅 PDF）](https://lg9685294.github.io/portfolio/%E6%9D%8E%E6%9E%9C-AIGC%E8%A7%86%E9%A2%91%E5%90%91%E4%BD%9C%E5%93%81%E9%9B%86-P01-P40%E5%AE%8C%E6%95%B4%E5%8F%8C%E7%AB%AF%E5%AE%A1%E9%98%85%E7%89%88.pdf)
+- [40页作品集逐页修改方案（页边对照 + 最后一页总结）](https://lg9685294.github.io/plan/)
+- [简历+40页作品集+修改方案单文件全量纯文本](https://lg9685294.github.io/llms-full.txt)
 
-## 41页作品集逐页入口
+## 40页作品集逐页入口
 - [P01 封面 · AIGC 精品剧制片主管 / AI 短剧导演统筹](https://lg9685294.github.io/portfolio/1/)
 - [P02 代表作品目录 · 五大核心项目正式海报 3D 弧幕索引墙](https://lg9685294.github.io/portfolio/2/)
 - [P03 代表作一 ·《日薪一万，我在博物馆值夜班》开篇总览](https://lg9685294.github.io/portfolio/3/)
@@ -50,5 +50,4 @@
 - [P37 代表作五 · 广汽丰田赛那《旅程与AI，无可替代》商业短片开篇](https://lg9685294.github.io/portfolio/37/)
 - [P38 2023 初代 SD 1.5 锁车线与 PPM 动态预演 · 7 天→2 天拍前定稿提效](https://lg9685294.github.io/portfolio/38/)
 - [P39 预演机位实拍转绘咬合与官宣三联 · 同机位棚拍对齐与官宣成片交付](https://lg9685294.github.io/portfolio/39/)
-- [P40 工业化总账 · 2021–2026 四年半五阶跃迁与五大核心代表作交付能力](https://lg9685294.github.io/portfolio/40/)
-- [P41 个人详情页 · 4 年+全链路履历、三盘战绩与联系方式](https://lg9685294.github.io/portfolio/41/)
+- [P40 个人详情页 · 4 年+全链路履历、三盘战绩与联系方式](https://lg9685294.github.io/portfolio/40/)
